@@ -7,9 +7,11 @@ title: 我的知识库
 
 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。
 
-## 人生几本书
+## 人生自疗书
 
 - [心灵烦恼]({{ site.baseurl }}/growup/inhead.html)
+- [运动]({{ site.baseurl }}/do/2026-10-21-do-exercise.html)
+- [做到领域最佳]({{ site.baseurl }}/startup/be-best-to-Y.html)
 
 
 ## 生活秩序
@@ -46,8 +48,6 @@ title: 我的知识库
 - [积极乐观，少看负面消息]({{ site.baseurl }}/living/positive.html)
 - [笔记]({{ site.baseurl }}/living/note.html)
 
-
-
 ## 当前可用资产
 
 - [资产]({{ site.baseurl }}/do/money.html)
@@ -65,7 +65,6 @@ title: 我的知识库
 
 - [英语]({{ site.baseurl }}/living/english.html)
 - [健康饮食]({{ site.baseurl }}/living/diet.html)
-- [运动]({{ site.baseurl }}/do/2026-10-21-do-exercise.html)
 - [投资指数基金]({{ site.baseurl }}/do/2026-10-21-keep-investing.html)
 - [种植蔬菜]({{ site.baseurl }}/living/grow-vegetables.html)
 - [英语日常对话]({{ site.baseurl }}/living/daily-english-conversation.html)
