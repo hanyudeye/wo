@@ -13,7 +13,7 @@ title: 解忧杂货店 | 我的知识库
 - [创业烦恼]({{ site.baseurl }}/growup/job.html)
 - [在网上做营销]({{ site.baseurl }}/growup/sell.html)
 - [做到领域最佳]({{ site.baseurl }}/startup/be-best-to-Y.html)
-
+- [文学创作]({{ site.baseurl }}/growup/文学创作.html)
 ## 生活秩序
 
 多实验，别做行动上的矮子
