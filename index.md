@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 我的知识库
+title: 解忧杂货店 | 我的知识库
 ---
 
 # 好好生活
@@ -11,6 +11,7 @@ title: 我的知识库
 
 - [心灵烦恼]({{ site.baseurl }}/growup/inhead.html)
 - [创业烦恼]({{ site.baseurl }}/growup/job.html)
+- [在网上做营销]({{ site.baseurl }}/growup/sell.html)
 - [做到领域最佳]({{ site.baseurl }}/startup/be-best-to-Y.html)
 
 ## 生活秩序
