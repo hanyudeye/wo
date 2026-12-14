@@ -10,9 +10,8 @@ title: 我的知识库
 ## 人生自疗书
 
 - [心灵烦恼]({{ site.baseurl }}/growup/inhead.html)
-- [运动]({{ site.baseurl }}/do/2026-10-21-do-exercise.html)
+- [创业烦恼]({{ site.baseurl }}/growup/job.html)
 - [做到领域最佳]({{ site.baseurl }}/startup/be-best-to-Y.html)
-
 
 ## 生活秩序
 
@@ -68,6 +67,7 @@ title: 我的知识库
 - [投资指数基金]({{ site.baseurl }}/do/2026-10-21-keep-investing.html)
 - [种植蔬菜]({{ site.baseurl }}/living/grow-vegetables.html)
 - [英语日常对话]({{ site.baseurl }}/living/daily-english-conversation.html)
+- [运动]({{ site.baseurl }}/do/2026-10-21-do-exercise.html)
 
 ## 读书
 
