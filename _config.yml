@@ -1,4 +1,5 @@
-theme: jekyll-theme-minimal
+# theme: jekyll-theme-minimal
+theme: jekyll-theme-octopress
 title:  何以解忧|我是蠢货|我的知识库
 # description: 个人知识库 / second brain
 lang: zh-CN
