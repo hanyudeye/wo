@@ -17,7 +17,7 @@ cargo install uair
 
 ```toml
 [defaults]
-format = "{name}: {time}\n"
+format = "{state}{name}: {time}\n"
 
 [[sessions]]
 id = "work"
