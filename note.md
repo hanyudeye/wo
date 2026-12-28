@@ -12,3 +12,9 @@ https://www.ezindie.com/weekly/issue-170
 开源 Mister Download Manager（MDM）下载器。作者称“比IDM快5倍
 
 https://www.mereith.com/post/203 如何做自己的开发 agent ，弄自己的agent 分身
+
+## 订阅
+
+https://www.ermao.net/sub/v2ray/ermao.net
+
+
