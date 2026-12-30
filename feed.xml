@@ -1,17 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>何以解忧|我是蠢货|我的知识库</title>
+    <title>蠢货手记</title>
     <link>https://hanyudeye.github.io/wo/</link>
-    <description>个人知识库 / second brain</description>
+    <description>写给自己的笔记：怎么活、怎么学、怎么做事。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:24:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:38:48 GMT</lastBuildDate>
     <atom:link href="https://hanyudeye.github.io/wo/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>《沉思录》：可用来成长的句子</title>
+      <link>https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:25:16 GMT</pubDate>
+      <description>《沉思录》：可用来成长的句子 马可·奥勒留（121—180），罗马皇帝，斯多葛派。这本书是他写给自己的修身笔记，不是发表之作。核心只有一句： 把力量用在自己能控制的事上 。 1. 控制二分：烦恼从哪来 “扰乱人们的不是事物本身，而是他们对事物的看法。” “对一件事不发表任何意见，使我们的灵魂不受扰乱，这是在我们力量范围之内的事情；因为事物本身并没有自然的力量形成我们的判断。” “如果你因外在事物而</description>
+    </item>
+    <item>
+      <title>文学创作</title>
+      <link>https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:25:16 GMT</pubDate>
+      <description>冬天 北风呼呼吹大地 缩手缩脚不肯下地 空调暖脚开起来 窗外呼啸伤不起 晚上好 丢掉一天的烦恼 甩掉一身疲惫 晚上向你问个好 轻快地放松自己 销售 销售方式 文字，故事，顺口溜 销售产品 人群广，复购 第一次创建，或创建品牌，效果好</description>
+    </item>
     <item>
       <title>摆脱贫穷</title>
       <link>https://hanyudeye.github.io/wo/living/%E6%91%86%E8%84%B1%E8%B4%AB%E7%A9%B7.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E6%91%86%E8%84%B1%E8%B4%AB%E7%A9%B7.html</guid>
-      <pubDate>Wed, 30 Dec 2026 05:24:12 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 05:25:16 GMT</pubDate>
       <description>1. 找产品 2. 学会卖 3. 找人卖 雇人卖 先摸清收支并止血：把每月收入/支出记清，砍掉非必要开支，先做到现金流为正（哪怕结余很少）。</description>
     </item>
     <item>
@@ -85,7 +99,7 @@
       <description>xv6 Book（精要） 原书：xv6: a simple, Unix like teaching operating system（MIT 6.S081 配套）。主题：用一个可读的小内核讲清 OS 机制。 xv6 是什么 RISC V 上的类 Unix 教学内核，代码量小，可完整读完。 用户态：简单 shell/工具；内核态：进程、内存、文件系统、驱动。 内容地图 OS interfaces ：</description>
     </item>
     <item>
-      <title>解忧杂货店 | 我的知识库</title>
+      <title>好好生活</title>
       <link>https://hanyudeye.github.io/wo/index.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
       <pubDate>Wed, 30 Dec 2026 01:39:34 GMT</pubDate>
@@ -125,13 +139,6 @@
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/uair.html</guid>
       <pubDate>Fri, 25 Dec 2026 09:32:53 GMT</pubDate>
       <description>uair（Linux 番茄钟） 极简 CLI 番茄钟：时间输出到 stdout，到点执行命令（可播放音乐/发通知），适合状态栏或终端。 安装 bash Arch yay S uair 或 cargo install uair 配置 ~/.config/uair/uair.toml （也可用 c 指定）： toml defaults format = "{state}{name}: {time}\n</description>
-    </item>
-    <item>
-      <title>文学创作</title>
-      <link>https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:32:53 GMT</pubDate>
-      <description>冬天 北风呼呼吹大地 缩手缩脚不肯下地 空调暖脚开起来 窗外呼啸伤不起 晚上好 丢掉一天的烦恼 甩掉一身疲惫 晚上向你问个好 轻快地放松自己 销售 销售方式 文字，故事，顺口溜 销售产品 人群广，复购 第一次创建，或创建品牌，效果好</description>
     </item>
     <item>
       <title>制作订阅</title>
@@ -377,13 +384,6 @@
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%97%B6%E9%97%B4%E7%AE%80%E5%8F%B2-%E9%9C%8D%E9%87%91.html</guid>
       <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
       <description>读书笔记：《时间简史》——史蒂芬·霍金 藏书中有两个文件： 时间简史 1 .txt （许明贤、吴忠超译，含完整十二章及爱因斯坦、伽利略、牛顿小传）和 时间简史.TXT （同一译本，另收霍金自写"感谢"和卡尔·沙冈"导言"，但章节标记不全、文末有截断符号与空字节）。本篇以 1 为主。霍金在"感谢"里说，1982 年在哈佛作洛伊伯演讲后决定写一本关于空间和时间的通俗读物；有人告诉他"书中的每个方程都会</description>
-    </item>
-    <item>
-      <title>《沉思录》：可用来成长的句子</title>
-      <link>https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</guid>
-      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
-      <description>《沉思录》：可用来成长的句子 马可·奥勒留（121—180），罗马皇帝，斯多葛派。这本书是他写给自己的修身笔记，不是发表之作。核心只有一句： 把力量用在自己能控制的事上 。 1. 控制二分：烦恼从哪来 “扰乱人们的不是事物本身，而是他们对事物的看法。” “对一件事不发表任何意见，使我们的灵魂不受扰乱，这是在我们力量范围之内的事情；因为事物本身并没有自然的力量形成我们的判断。” “如果你因外在事物而</description>
     </item>
     <item>
       <title>读书笔记：《激发无限的潜力》——安东尼·罗宾斯</title>
