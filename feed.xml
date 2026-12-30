@@ -5,20 +5,104 @@
     <link>https://hanyudeye.github.io/wo/</link>
     <description>个人知识库 / second brain</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:34:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:01:27 GMT</lastBuildDate>
     <atom:link href="https://hanyudeye.github.io/wo/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Crafting Interpreters（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/crafting-interpreters-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/crafting-interpreters-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>Crafting Interpreters（精要） 原书：Crafting Interpreters（Robert Nystrom，全书开源）。主题：从零实现两套解释器，理解语言实现。 两条实现线 jlox（Part II，Java） ：树遍历解释器，重概念与正确性 clox（Part III，C） ：字节码虚拟机，重性能与底层表示 内容地图 A Tree Walk Interpreter（jlo</description>
+    </item>
+    <item>
+      <title>CSAPP（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/csapp-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/csapp-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>CSAPP（精要） 原书：Computer Systems: A Programmer's Perspective（深入理解计算机系统）。主题：从程序员视角理解系统，写出正确且快的代码。 内容地图 信息表示 ：二进制/补码/浮点，溢出与精度坑 程序的机器级表示 ：x86 64 汇编、控制流、过程调用栈、数组/结构体布局 处理器体系结构 ：流水线、冒险（概念层） 优化程序性能 ：消除瓶颈、局部性、现</description>
+    </item>
+    <item>
+      <title>free-programming-books（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/free-programming-books-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/free-programming-books-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>free programming books（精要） 原项目：EbookFoundation/free programming books。主题：免费编程/计算机书籍与资源索引（非单本书）。 怎么用 按 语言/主题 定位：Algorithms、OS、DB、Network、Compilers、ML、语言（C/Python/Go/Rust…）。 优先选“Free book/Official”标记且仍可</description>
+    </item>
+    <item>
+      <title>Linux Insides 中文翻译（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/linux-insides-zh-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/linux-insides-zh-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>Linux Insides 中文翻译（精要） 原项目：MintCN/linux insides zh。主题：linux insides 的中文翻译版，内容对应 Linux 内核内部原理。 说明 与 Linux Insides（精要） ./linux insides 精要.md 同源，适合优先中文阅读。 翻译可能滞后于上游英文版；遇到疑点以英文原版/内核源码为准。 阅读主线（同原书） 启动：Boot</description>
+    </item>
+    <item>
+      <title>Linux Insides（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/linux-insides-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/linux-insides-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>Linux Insides（精要） 原书：0xAX/linux insides（在线，持续更新）。主题：Linux 内核内部原理。 怎么读 按启动流程往下读最顺：Booting → Initialization → Interrupts → Syscalls → 其余子系统。 配合源码（内核版本随书更新）边看边搜符号。 内容地图 Booting ：从加电到内核 BIOS/UEFI 引导、引导扇区 </description>
+    </item>
+    <item>
+      <title>Linux Kernel Module Programming Guide（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/linux-kernel-module-programming-guide-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/linux-kernel-module-programming-guide-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>Linux Kernel Module Programming Guide（精要） 原书：sysprog21/lkmpg。主题：Linux 内核模块（LKM）编程入门到实作。 核心概念 内核模块：可动态加载/卸载的内核代码（ .ko ），用于驱动、文件系统等。 运行在内核态，无用户态保护；bug 易 panic。 内容地图 Hello World ： module init/module exit</description>
+    </item>
+    <item>
+      <title>OSSU Computer Science（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/ossu-computer-science-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/ossu-computer-science-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>OSSU Computer Science（精要） 原项目：ossu/computer science。主题：开源 CS 自学路线（课程+书目），对标本科 CS 核心。 课程结构（主线） Intro CS ：编程入门、计算思维 Core CS 核心编程：函数式/命令式、软件构造 核心数学：离散数学、微积分/线代基础 CS Tools：终端、版本控制等 核心系统：计算机组成、体系结构、操作系统、网络</description>
+    </item>
+    <item>
+      <title>OSTEP Projects（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/ostep-projects-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/ostep-projects-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>OSTEP Projects（精要） 配套：OSTEP 的编程项目集。目标：把 OS 概念落到代码。 项目地图（按主题） 初始/工具 ：Unix utilities（wcat/wgrep/wzip/wunzip）、reverse 等，熟悉 C 与系统调用 进程/调度 initial xv6 ：搭 xv6 环境 scheduling xv6 lottery ：在 xv6 实现彩票调度 shell ：</description>
+    </item>
+    <item>
+      <title>OSTEP（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/ostep-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/ostep-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>OSTEP（精要） 原书：Operating Systems: Three Easy Pieces（Remzi &amp; Andrea）。免费在线。主题：操作系统三大块——虚拟化、并发、持久化。 三个 Easy Pieces Virtualization（虚拟化） ：CPU/内存的抽象 Concurrency（并发） ：多线程与同步 Persistence（持久化） ：磁盘/文件系统 内容地图 虚拟化 </description>
+    </item>
+    <item>
+      <title>xv6 Book（精要）</title>
+      <link>https://hanyudeye.github.io/wo/books/xv6-book-%E7%B2%BE%E8%A6%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/xv6-book-%E7%B2%BE%E8%A6%81.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>xv6 Book（精要） 原书：xv6: a simple, Unix like teaching operating system（MIT 6.S081 配套）。主题：用一个可读的小内核讲清 OS 机制。 xv6 是什么 RISC V 上的类 Unix 教学内核，代码量小，可完整读完。 用户态：简单 shell/工具；内核态：进程、内存、文件系统、驱动。 内容地图 OS interfaces ：</description>
+    </item>
+    <item>
+      <title>摆脱贫穷</title>
+      <link>https://hanyudeye.github.io/wo/living/%E6%91%86%E8%84%B1%E8%B4%AB%E7%A9%B7.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E6%91%86%E8%84%B1%E8%B4%AB%E7%A9%B7.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:27 GMT</pubDate>
+      <description>1. 找产品 2. 学会卖 3. 找人卖 雇人卖 先摸清收支并止血：把每月收入/支出记清，砍掉非必要开支，先做到现金流为正（哪怕结余很少）。</description>
+    </item>
+    <item>
+      <title>解忧杂货店 | 我的知识库</title>
+      <link>https://hanyudeye.github.io/wo/index.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:39:34 GMT</pubDate>
+      <description>我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。 做空闲的异类（蠢货），不要做焦虑的蠢货，起码不会累着。 蠢货行为规范： 剥指甲 偷懒睡觉 变换坐姿 就是不看视频 好好生活 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。 人生自疗书 心灵烦恼 {{ site.baseurl }}/growup/inhead.html 创业烦恼 {{ site.baseurl }}/gro</description>
+    </item>
     <item>
       <title>elfeed1.org 前100个博主主业/副业统计</title>
       <link>https://hanyudeye.github.io/wo/startup/elfeed_top100_stats.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/elfeed_top100_stats.html</guid>
-      <pubDate>Wed, 30 Dec 2026 01:34:38 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 01:39:34 GMT</pubDate>
       <description>elfeed1.org 前100个博主主业/副业统计 来源： /home/wuming/me/config/emacs/script/elfeed1.org （按文件出现顺序取前100条） 生成日期：2026 12 30 说明：基于订阅条目名称/URL、可抓取的站点首页简介与公开可识别信息做尽力推断；部分站点无法抓取或为机构/聚合源，标注“不详/机构/异常”。 47 与 1 为同一博客（重复）。 </description>
     </item>
     <item>
       <title>世界500强前100：业务与核心竞争力（2025）</title>
       <link>https://hanyudeye.github.io/wo/startup/%E4%B8%96%E7%95%8C500%E5%BC%BA%E5%89%8D100-%E4%B8%9A%E5%8A%A1%E4%B8%8E%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/%E4%B8%96%E7%95%8C500%E5%BC%BA%E5%89%8D100-%E4%B8%9A%E5%8A%A1%E4%B8%8E%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B.html</guid>
-      <pubDate>Wed, 30 Dec 2026 01:34:38 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 01:39:34 GMT</pubDate>
       <description>世界500强前100：业务与核心竞争力（2025） 数据来源：2025年《财富》世界500强榜单（按营业收入排名）。"核心竞争力"为基于公开信息的概括，便于快速建立认知。 总表（1 100） 排名 公司 国家 主营业务 核心竞争力 : 1 沃尔玛 WALMART 美国 全渠道零售（大卖场/山姆/电商） 极致供应链与规模采购、线下门店网络+线上履约融合、天天低价心智 2 亚马逊 AMAZON.COM</description>
     </item>
     <item>
@@ -47,7 +131,7 @@
       <link>https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</guid>
       <pubDate>Fri, 25 Dec 2026 09:32:53 GMT</pubDate>
-      <description>冬天 北风呼呼吹大地 缩手缩脚不肯下地 空调暖脚开起来 窗外呼啸伤不起 晚上好 陈默小龙虾馆 青阳店 7364640055040542756 王宝器麻椒鱼 新北店 7637349661347235867 乐品光头鸡 7494622500760913935 UBM女装 7337555399156959266 Dark66·Vintage咖啡 7280393857827604537 懒婆娘洗衣 720</description>
+      <description>冬天 北风呼呼吹大地 缩手缩脚不肯下地 空调暖脚开起来 窗外呼啸伤不起 晚上好 丢掉一天的烦恼 甩掉一身疲惫 晚上向你问个好 轻快地放松自己 销售 销售方式 文字，故事，顺口溜 销售产品 人群广，复购 第一次创建，或创建品牌，效果好</description>
     </item>
     <item>
       <title>制作订阅</title>
@@ -55,13 +139,6 @@
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/todo/%E5%88%B6%E4%BD%9C%E8%AE%A2%E9%98%85.html</guid>
       <pubDate>Wed, 23 Dec 2026 06:58:56 GMT</pubDate>
       <description>这是一个订阅客户端 FreshRSS（功能多、PHP，支持插件/多用户） docker run d name freshrss p 8080:80 \ v freshrss data:/var/www/FreshRSS/data \ v freshrss extensions:/var/www/FreshRSS/extensions \ freshrss/freshrss:latest 访问 ht</description>
-    </item>
-    <item>
-      <title>拜托贫穷</title>
-      <link>https://hanyudeye.github.io/wo/living/%E6%8B%9C%E6%89%98%E8%B4%AB%E7%A9%B7.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E6%8B%9C%E6%89%98%E8%B4%AB%E7%A9%B7.html</guid>
-      <pubDate>Mon, 21 Dec 2026 09:30:04 GMT</pubDate>
-      <description>1. 找产品 2. 学会卖 3. 找人卖 雇人卖 先摸清收支并止血：把每月收入/支出记清，砍掉非必要开支，先做到现金流为正（哪怕结余很少）。</description>
     </item>
     <item>
       <title>经济与社会</title>
@@ -125,13 +202,6 @@
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/%E5%A5%BD%E6%96%87/%E9%BB%98%E8%AE%A4%E7%86%B5%E5%A2%9E-%E4%BD%A0%E5%9C%A8%E4%B9%8E%E7%9A%84%E4%B8%80%E5%88%87%E9%83%BD%E9%9C%80%E8%A6%81%E6%8C%81%E7%BB%AD%E7%BB%B4%E6%8A%A4.html</guid>
       <pubDate>Sun, 20 Dec 2026 23:41:48 GMT</pubDate>
       <description>默认熵增：你在乎的一切，都需要持续维护 原文： Assume Entropy. https://x.com/jawestenberg/status/2124973478927642760 作者：JA Westenberg（ @jawestenberg https://x.com/jawestenberg ），2026 年 11 月 23 日发布于 X 版权归原作者所有，本文仅为学习交流目的的中文翻</description>
-    </item>
-    <item>
-      <title>解忧杂货店 | 我的知识库</title>
-      <link>https://hanyudeye.github.io/wo/index.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:32:33 GMT</pubDate>
-      <description>我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。 做空闲的异类（蠢货），不要做焦虑的蠢货，起码不会累着。 蠢货行为规范： 剥指甲 偷懒睡觉 变换坐姿 就是不看视频 好好生活 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。 人生自疗书 心灵烦恼 {{ site.baseurl }}/growup/inhead.html 创业烦恼 {{ site.baseurl }}/gro</description>
     </item>
     <item>
       <title>life</title>
