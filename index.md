@@ -94,3 +94,7 @@ title: 解忧杂货店 | 我的知识库
 
 - [好用软件]({{ site.baseurl }}/computer/2026-10-22-good-soft.html)
 - [安全使用电脑]({{ site.baseurl }}/computer/2026-10-26-use-the-computer-safely.html)
+
+## 订阅
+
+- [RSS 订阅]({{ site.baseurl }}/feed.xml)

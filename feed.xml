@@ -1,0 +1,998 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>何以解忧|我是蠢货|我的知识库</title>
+    <link>https://hanyudeye.github.io/wo/</link>
+    <description>个人知识库 / second brain</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 30 Dec 2026 01:34:38 GMT</lastBuildDate>
+    <atom:link href="https://hanyudeye.github.io/wo/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>elfeed1.org 前100个博主主业/副业统计</title>
+      <link>https://hanyudeye.github.io/wo/startup/elfeed_top100_stats.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/elfeed_top100_stats.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:34:38 GMT</pubDate>
+      <description>elfeed1.org 前100个博主主业/副业统计 来源： /home/wuming/me/config/emacs/script/elfeed1.org （按文件出现顺序取前100条） 生成日期：2026 12 30 说明：基于订阅条目名称/URL、可抓取的站点首页简介与公开可识别信息做尽力推断；部分站点无法抓取或为机构/聚合源，标注“不详/机构/异常”。 47 与 1 为同一博客（重复）。 </description>
+    </item>
+    <item>
+      <title>世界500强前100：业务与核心竞争力（2025）</title>
+      <link>https://hanyudeye.github.io/wo/startup/%E4%B8%96%E7%95%8C500%E5%BC%BA%E5%89%8D100-%E4%B8%9A%E5%8A%A1%E4%B8%8E%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/%E4%B8%96%E7%95%8C500%E5%BC%BA%E5%89%8D100-%E4%B8%9A%E5%8A%A1%E4%B8%8E%E6%A0%B8%E5%BF%83%E7%AB%9E%E4%BA%89%E5%8A%9B.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:34:38 GMT</pubDate>
+      <description>世界500强前100：业务与核心竞争力（2025） 数据来源：2025年《财富》世界500强榜单（按营业收入排名）。"核心竞争力"为基于公开信息的概括，便于快速建立认知。 总表（1 100） 排名 公司 国家 主营业务 核心竞争力 : 1 沃尔玛 WALMART 美国 全渠道零售（大卖场/山姆/电商） 极致供应链与规模采购、线下门店网络+线上履约融合、天天低价心智 2 亚马逊 AMAZON.COM</description>
+    </item>
+    <item>
+      <title>网络测试提示词</title>
+      <link>https://hanyudeye.github.io/wo/ai/%E7%BD%91%E7%BB%9C%E6%B5%8B%E8%AF%95%E6%8F%90%E7%A4%BA%E8%AF%8D.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/ai/%E7%BD%91%E7%BB%9C%E6%B5%8B%E8%AF%95%E6%8F%90%E7%A4%BA%E8%AF%8D.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:32:53 GMT</pubDate>
+      <description>使用的提示词 帮我全面诊断家里的 Wi Fi 和网络，找出真正的瓶颈，并一步步指导我修好。 重要要求：下面这些测试必须严格一项一项顺序执行，不要同时跑，避免互相干扰导致延迟和测速失真。 Wi Fi 与本机网络状态： 检查我的 Wi Fi 连接情况，包括频段、信道、信道宽度、信号、噪声、信噪比、协商速率、接口错包统计以及 IPv6 状态。扫描周围 Wi Fi 网络，列出 5GHz 和 2.4GHz </description>
+    </item>
+    <item>
+      <title>SSH 教程</title>
+      <link>https://hanyudeye.github.io/wo/computer/ssh.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/ssh.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:32:53 GMT</pubDate>
+      <description>给我简单说下 ssh 怎么使用密钥访问的 ssh keygen 生成密钥对：私钥留本机（如 ~/.ssh/id ed25519），公钥放服务器 ~/.ssh/authorized keys（可用 ssh copy id）。 连接时服务器用公钥发起挑战，客户端用私钥签名应答；验证通过即登录，私钥不离开本机。 SSH 教程 基本用法 bash ssh user@host 默认端口22 ssh p 22</description>
+    </item>
+    <item>
+      <title>uair（Linux 番茄钟）</title>
+      <link>https://hanyudeye.github.io/wo/computer/uair.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/uair.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:32:53 GMT</pubDate>
+      <description>uair（Linux 番茄钟） 极简 CLI 番茄钟：时间输出到 stdout，到点执行命令（可播放音乐/发通知），适合状态栏或终端。 安装 bash Arch yay S uair 或 cargo install uair 配置 ~/.config/uair/uair.toml （也可用 c 指定）： toml defaults format = "{state}{name}: {time}\n</description>
+    </item>
+    <item>
+      <title>文学创作</title>
+      <link>https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/growup/%E6%96%87%E5%AD%A6%E5%88%9B%E4%BD%9C.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:32:53 GMT</pubDate>
+      <description>冬天 北风呼呼吹大地 缩手缩脚不肯下地 空调暖脚开起来 窗外呼啸伤不起 晚上好 陈默小龙虾馆 青阳店 7364640055040542756 王宝器麻椒鱼 新北店 7637349661347235867 乐品光头鸡 7494622500760913935 UBM女装 7337555399156959266 Dark66·Vintage咖啡 7280393857827604537 懒婆娘洗衣 720</description>
+    </item>
+    <item>
+      <title>制作订阅</title>
+      <link>https://hanyudeye.github.io/wo/todo/%E5%88%B6%E4%BD%9C%E8%AE%A2%E9%98%85.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/todo/%E5%88%B6%E4%BD%9C%E8%AE%A2%E9%98%85.html</guid>
+      <pubDate>Wed, 23 Dec 2026 06:58:56 GMT</pubDate>
+      <description>这是一个订阅客户端 FreshRSS（功能多、PHP，支持插件/多用户） docker run d name freshrss p 8080:80 \ v freshrss data:/var/www/FreshRSS/data \ v freshrss extensions:/var/www/FreshRSS/extensions \ freshrss/freshrss:latest 访问 ht</description>
+    </item>
+    <item>
+      <title>拜托贫穷</title>
+      <link>https://hanyudeye.github.io/wo/living/%E6%8B%9C%E6%89%98%E8%B4%AB%E7%A9%B7.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E6%8B%9C%E6%89%98%E8%B4%AB%E7%A9%B7.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:30:04 GMT</pubDate>
+      <description>1. 找产品 2. 学会卖 3. 找人卖 雇人卖 先摸清收支并止血：把每月收入/支出记清，砍掉非必要开支，先做到现金流为正（哪怕结余很少）。</description>
+    </item>
+    <item>
+      <title>经济与社会</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%BB%8F%E6%B5%8E%E4%B8%8E%E7%A4%BE%E4%BC%9A.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%BB%8F%E6%B5%8E%E4%B8%8E%E7%A4%BE%E4%BC%9A.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:30:04 GMT</pubDate>
+      <description>经济发展的最终目的是什么？ 如果经济增长只是为了： 生产更多商品； 创造更多利润； 提高资产价格； 让人们消费更多； 让企业不断扩大规模； 那么人的生活不一定会更轻松。 但如果经济增长最终能够转化为： 更短的工作时间； 更稳定的生活保障； 更多自主支配时间； 更低的生存成本； 更大的个人选择权； 那么经济增长才真正改善了人的生活。 一个人每年收入增加 20%，但每天多工作 3 小时，始终担心失业，</description>
+    </item>
+    <item>
+      <title>将JSON数据格式输出</title>
+      <link>https://hanyudeye.github.io/wo/code/%E5%B0%86JSON%E6%95%B0%E6%8D%AE%E6%A0%BC%E5%BC%8F%E8%BE%93%E5%87%BA.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/code/%E5%B0%86JSON%E6%95%B0%E6%8D%AE%E6%A0%BC%E5%BC%8F%E8%BE%93%E5%87%BA.html</guid>
+      <pubDate>Mon, 21 Dec 2026 02:52:50 GMT</pubDate>
+      <description>json { "id":1, "name":"yellow flower" }, { "id":2, "name":"blue flower" }, { "id":3, "name":"green flower" }</description>
+    </item>
+    <item>
+      <title>ai</title>
+      <link>https://hanyudeye.github.io/wo/computer/ai.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/ai.html</guid>
+      <pubDate>Mon, 21 Dec 2026 02:52:50 GMT</pubDate>
+      <description>Agent</description>
+    </item>
+    <item>
+      <title>计算机书籍</title>
+      <link>https://hanyudeye.github.io/wo/computer/%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%B9%A6%E7%B1%8D.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%B9%A6%E7%B1%8D.html</guid>
+      <pubDate>Mon, 21 Dec 2026 02:52:50 GMT</pubDate>
+      <description>计算机书籍 Linux 内核 0xAX/linux insides https://github.com/0xAX/linux insides Linux 内核内部原理（在线书，持续更新） sysprog21/lkmpg https://github.com/sysprog21/lkmpg The Linux Kernel Module Programming Guide（内核模块编程） Mint</description>
+    </item>
+    <item>
+      <title>马尔代夫</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB.html</guid>
+      <pubDate>Mon, 21 Dec 2026 02:52:50 GMT</pubDate>
+      <description>一个人要3万</description>
+    </item>
+    <item>
+      <title>一想到今天连1个token都没消耗，怅然若失</title>
+      <link>https://hanyudeye.github.io/wo/ai/%E4%B8%80%E6%83%B3%E5%88%B0%E4%BB%8A%E5%A4%A9%E8%BF%9E1%E4%B8%AAtoken%E9%83%BD%E6%B2%A1%E6%B6%88%E8%80%97%E6%80%85%E7%84%B6%E8%8B%A5%E5%A4%B1.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/ai/%E4%B8%80%E6%83%B3%E5%88%B0%E4%BB%8A%E5%A4%A9%E8%BF%9E1%E4%B8%AAtoken%E9%83%BD%E6%B2%A1%E6%B6%88%E8%80%97%E6%80%85%E7%84%B6%E8%8B%A5%E5%A4%B1.html</guid>
+      <pubDate>Sun, 20 Dec 2026 23:41:48 GMT</pubDate>
+      <description>一想到今天连1个token都没消耗，怅然若失 一想到今天连 1 个 token 都没消耗，心里竟有点空落落的。细想原因，大概有三层。 把“调用 AI”误当成了“产出”。 token 成了努力的计量单位，没消耗就像没干活，焦虑随之冒出来。 思考被外包惯了。 遇到问题先丢给模型，自己动脑的肌肉慢慢生疏，一旦不用就心虚。 快反馈成了瘾。 信息环境推着人追求即时响应，而独立思考往往慢、安静，没有数字跳动。</description>
+    </item>
+    <item>
+      <title>自媒体达人营销</title>
+      <link>https://hanyudeye.github.io/wo/startup/%E8%87%AA%E5%AA%92%E4%BD%93%E8%BE%BE%E4%BA%BA%E8%90%A5%E9%94%80.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/%E8%87%AA%E5%AA%92%E4%BD%93%E8%BE%BE%E4%BA%BA%E8%90%A5%E9%94%80.html</guid>
+      <pubDate>Sun, 20 Dec 2026 23:41:48 GMT</pubDate>
+      <description>自媒体达人营销 给自媒体或小品牌做增长时，达人合作的核心不是“找大号”，而是找对受众。 先想清楚 目标：涨曝光、带转化、攒内容素材，还是借信任背书。 预算：现金、产品置换，还是按成交分佣。 底线：哪些内容、话术、竞品冲突不能碰。 怎么选人 先看受众是否匹配，不看粉丝数。1 万粉但粉丝正好是目标用户，通常强过 50 万泛粉。 看互动质量：评论是否像真人在聊，赞评比是否自然，近期有没有异常涨粉。 看历</description>
+    </item>
+    <item>
+      <title>我的快速阅读与知识内化方法：不止读书，更要把内容变成自我迭代</title>
+      <link>https://hanyudeye.github.io/wo/%E5%A5%BD%E6%96%87/%E6%88%91%E7%9A%84%E5%BF%AB%E9%80%9F%E9%98%85%E8%AF%BB%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%86%85%E5%8C%96%E6%96%B9%E6%B3%95.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/%E5%A5%BD%E6%96%87/%E6%88%91%E7%9A%84%E5%BF%AB%E9%80%9F%E9%98%85%E8%AF%BB%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%86%85%E5%8C%96%E6%96%B9%E6%B3%95.html</guid>
+      <pubDate>Sun, 20 Dec 2026 23:41:48 GMT</pubDate>
+      <description>我的快速阅读与知识内化方法：不止读书，更要把内容变成自我迭代 来源：https://www.cnfeat.com/posts/2026/07/10/%E6%88%91%E7%9A%84%E5%BF%AB%E9%80%9F%E9%98%85%E8%AF%BB%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%86%85%E5%8C%96%E6%96%B9%E6%B3%95%E4%B8%8D</description>
+    </item>
+    <item>
+      <title>默认熵增：你在乎的一切，都需要持续维护</title>
+      <link>https://hanyudeye.github.io/wo/%E5%A5%BD%E6%96%87/%E9%BB%98%E8%AE%A4%E7%86%B5%E5%A2%9E-%E4%BD%A0%E5%9C%A8%E4%B9%8E%E7%9A%84%E4%B8%80%E5%88%87%E9%83%BD%E9%9C%80%E8%A6%81%E6%8C%81%E7%BB%AD%E7%BB%B4%E6%8A%A4.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/%E5%A5%BD%E6%96%87/%E9%BB%98%E8%AE%A4%E7%86%B5%E5%A2%9E-%E4%BD%A0%E5%9C%A8%E4%B9%8E%E7%9A%84%E4%B8%80%E5%88%87%E9%83%BD%E9%9C%80%E8%A6%81%E6%8C%81%E7%BB%AD%E7%BB%B4%E6%8A%A4.html</guid>
+      <pubDate>Sun, 20 Dec 2026 23:41:48 GMT</pubDate>
+      <description>默认熵增：你在乎的一切，都需要持续维护 原文： Assume Entropy. https://x.com/jawestenberg/status/2124973478927642760 作者：JA Westenberg（ @jawestenberg https://x.com/jawestenberg ），2026 年 11 月 23 日发布于 X 版权归原作者所有，本文仅为学习交流目的的中文翻</description>
+    </item>
+    <item>
+      <title>解忧杂货店 | 我的知识库</title>
+      <link>https://hanyudeye.github.io/wo/index.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
+      <pubDate>Thu, 17 Dec 2026 10:32:33 GMT</pubDate>
+      <description>我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。 做空闲的异类（蠢货），不要做焦虑的蠢货，起码不会累着。 蠢货行为规范： 剥指甲 偷懒睡觉 变换坐姿 就是不看视频 好好生活 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。 人生自疗书 心灵烦恼 {{ site.baseurl }}/growup/inhead.html 创业烦恼 {{ site.baseurl }}/gro</description>
+    </item>
+    <item>
+      <title>life</title>
+      <link>https://hanyudeye.github.io/wo/living/life.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/life.html</guid>
+      <pubDate>Thu, 17 Dec 2026 10:32:33 GMT</pubDate>
+      <description>找朋友： 见面聊实质：工作、家庭负担、金钱观、生育、婚后住哪。3次见面聊不清基本观，就下一个。 成长 1. 非零日法则：一天可以过得很烂，但不能是零 2. 对待"三个你"：过去的你、现在的你、未来的你。对过去宽厚，对未来投资，对当下肯定。 3. 运动 4. 读书 96岁奶奶的纪律课：把行动和情绪分开 别再说"我焦虑所以不能做"，改成"我现在有焦虑的感觉，同时我打算做 25 分钟"。 累了就累着做：</description>
+    </item>
+    <item>
+      <title>台湾</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8F%B0%E6%B9%BE.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8F%B0%E6%B9%BE.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:03:45 GMT</pubDate>
+      <description>去哪儿网团购： 2799 包括往返机票，入台证，和台北捷运卡。</description>
+    </item>
+    <item>
+      <title>土耳其</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%9C%9F%E8%80%B3%E5%85%B6.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%9C%9F%E8%80%B3%E5%85%B6.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:03:45 GMT</pubDate>
+      <description>签证费 850 机票 来回 4300 电话卡 turkcell 注意敲诈 景点 Hagia Sophia 热气球 清真寺</description>
+    </item>
+    <item>
+      <title>career-planning</title>
+      <link>https://hanyudeye.github.io/wo/living/career-planning.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/career-planning.html</guid>
+      <pubDate>Tue, 15 Dec 2026 05:23:23 GMT</pubDate>
+      <description>做自己的酿酒小作坊? 做自己的酒? 可以考虑做老年护理师 暂时不会被AI取代 通过看文章，我发现大多不是创业，而是改进，所以改进产品也可以开公司创业</description>
+    </item>
+    <item>
+      <title>learn</title>
+      <link>https://hanyudeye.github.io/wo/living/learn.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/learn.html</guid>
+      <pubDate>Tue, 15 Dec 2026 05:23:23 GMT</pubDate>
+      <description>学习是重建 神经连接（突触连接）的过程，即通过突触可塑性（synaptic plasticity）改变神经元之间的连接强度、修剪旧连接、建立新连接。 反复推敲，想象逻辑，反思 最好有实验演示 概括和辨析属于比”记住“高得多的层次，直接在最底层材料上练高层能力，效率远高于反复默读。 要概括，必须先记住并理解；要辨析，必须能区分。所以练高层时低层被顺带练到，再反复默读就是重复劳动。 在家自学的困境: </description>
+    </item>
+    <item>
+      <title>sell</title>
+      <link>https://hanyudeye.github.io/wo/growup/sell.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/growup/sell.html</guid>
+      <pubDate>Mon, 14 Dec 2026 03:13:14 GMT</pubDate>
+      <description>一句话概括：网上销售 = 选好产品/服务 → 选合适渠道承接 → 拿到流量 → 沟通成交 → 履约售后，同时合规记账。 一、前期准备 1. 确定卖什么 实物：货源（1688、工厂、一件代发、自己囤货），算清楚进货、快递、平台扣点、投放成本，保证有利润；特殊品类要资质（食品、美妆、医疗器械等）。 服务/虚拟：设计、咨询、本地服务、教程、代运营，交付方式提前定好。 先验证需求：看同行销量、用户评价，不</description>
+    </item>
+    <item>
+      <title>job</title>
+      <link>https://hanyudeye.github.io/wo/growup/job.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/growup/job.html</guid>
+      <pubDate>Mon, 14 Dec 2026 02:00:46 GMT</pubDate>
+      <description>创业的烦恼，大多集中在这几块，直白说： 1. 钱的压力 现金流是最头疼的。收入不稳定，回款慢、支出固定（房租、人工、物料、投放），有时候看着有订单，手里却没钱周转；赚了怕扩张踩坑，亏了怕撑不住。 2. 不确定性，没有稳定安全感 上班是到点拿工资，创业收入起伏很大。今天爆单，明天没单；流量、平台规则一变，生意直接受影响，心里一直悬着，很难踏实。 3. 琐事多，精力被撕碎 不只是做业务，还要管合规、审</description>
+    </item>
+    <item>
+      <title>inhead</title>
+      <link>https://hanyudeye.github.io/wo/growup/inhead.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/growup/inhead.html</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:25 GMT</pubDate>
+      <description>先一句话：自我鼓励不是硬喊鸡汤，核心是 改变你对自己说话的方式 + 调整生理状态 + 用工具辅助 。下面分方法、音频/工具、小技术，都是自己一个人就能做的。 一、日常给自己打气的实操方法 1. 换内心台词（最重要） 很多人习惯自我批判：“我又搞砸了、我不行”。改成 事实+宽容+行动型话术 ： 不要：我好笨，做不好。 换成：这件事这次不顺，我可以试试另一个办法。 不要：我一点动力都没有。 换成：我现</description>
+    </item>
+    <item>
+      <title>原子习惯 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%8E%9F%E5%AD%90%E4%B9%A0%E6%83%AF%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%8E%9F%E5%AD%90%E4%B9%A0%E6%83%AF%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Sun, 13 Dec 2026 05:39:08 GMT</pubDate>
+      <description>原子习惯 · 通俗读本 《Atomic Habits》，James Clear 著，2018。中译名《掌控习惯》。 一句话： 你不会升到目标的高度，只会落到系统的水平。 （You do not rise to the level of your goals. You fall to the level of your systems.） 适读人群：想改行为但总失败的人；以及想搞清"为什么我坚持不下</description>
+    </item>
+    <item>
+      <title>读书笔记：《经济学原理》——曼昆（N. Gregory Mankiw）</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86-%E6%9B%BC%E6%98%86.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86-%E6%9B%BC%E6%98%86.html</guid>
+      <pubDate>Sun, 13 Dec 2026 05:39:08 GMT</pubDate>
+      <description>读书笔记：《经济学原理》——曼昆（N. Gregory Mankiw） 一、内容概述 全书由 十大原理 统摄，分三组： 人们如何作出决策 1. 人们面临交替关系（"天下没有白吃的午餐"） 2. 某种东西的成本是为了得到它而放弃的东西（机会成本） 3. 理性人考虑边际量 4. 人们会对激励作出反应 人们如何相互交易 5. 贸易能使每个人状况更好 6. 市场通常是组织经济活动的一种好方法 7. 政府有</description>
+    </item>
+    <item>
+      <title>ERROR 1698 (28000): Access denied for user 'root'@'localhost'</title>
+      <link>https://hanyudeye.github.io/wo/computer/mysql.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/mysql.html</guid>
+      <pubDate>Sat, 12 Dec 2026 02:59:58 GMT</pubDate>
+      <description>二、修改 root 账号，允许密码登录 进入 MySQL 后， 依次执行下面 3 条命令 （复制粘贴）： sql 1. 修改 root 密码认证方式 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql native password BY '你的新密码'; 2. 刷新权限 FLUSH PRIVILEGES; 3. 退出 exit; 示例（密码设为</description>
+    </item>
+    <item>
+      <title>心态</title>
+      <link>https://hanyudeye.github.io/wo/living/%E5%BF%83%E6%80%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E5%BF%83%E6%80%81.html</guid>
+      <pubDate>Sat, 12 Dec 2026 02:59:58 GMT</pubDate>
+      <description>心态 心态不是天生的，是可以练的。核心一句话： 先稳住情绪，再腾手解决问题。 往好处想 ≠ 骗自己 区分两件事： 面对问题 （该查资料查资料、该看医生看医生）和 面对情绪 （别让问题把自己吞掉）。 认知重评：半杯水，看见"还有半杯"的人有劲儿去续水。 数据：人担心的事约 85% 从未发生；发生了的，79% 比预想好。真正要操心的不到 5%。 接纳，而不是对抗 拒绝痛苦情绪会让它更强烈（"别想粉红色</description>
+    </item>
+    <item>
+      <title>《谁动了我的奶酪？》读书笔记</title>
+      <link>https://hanyudeye.github.io/wo/books/%E3%80%8A%E8%B0%81%E5%8A%A8%E4%BA%86%E6%88%91%E7%9A%84%E5%A5%B6%E9%85%AA%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E3%80%8A%E8%B0%81%E5%8A%A8%E4%BA%86%E6%88%91%E7%9A%84%E5%A5%B6%E9%85%AA%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:57:47 GMT</pubDate>
+      <description>《谁动了我的奶酪？》读书笔记 作者：斯宾塞·约翰逊（Spencer Johnson） 初版：1998 年 读后一句话：变化本身不伤人，拒绝承认变化才伤人；与其追问"谁动了我的奶酪"，不如穿上跑鞋去找新的。 一、本书简介 1. 结构：一个故事，三层讲述 全书分三部分： 1. 同学聚会 ：一群老同学在午餐会上聊起各自生活的变化，发现大家都害怕改变。迈克尔讲了一个故事。 2. 核心寓言 ：四个小家伙在迷</description>
+    </item>
+    <item>
+      <title>《野性的呼唤》读书笔记</title>
+      <link>https://hanyudeye.github.io/wo/books/%E3%80%8A%E9%87%8E%E6%80%A7%E7%9A%84%E5%91%BC%E5%94%A4%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E3%80%8A%E9%87%8E%E6%80%A7%E7%9A%84%E5%91%BC%E5%94%A4%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:57:47 GMT</pubDate>
+      <description>《野性的呼唤》读书笔记 作者：杰克·伦敦（Jack London） 出版：1903 年 读后一句话：文明是外衣，野性是底色；真正强大的人，既能在规则中生存，也听得见自己内心的呼唤。 一、本书简介 1. 故事梗概 巴克（Buck）是米勒法官家一条养尊处优的大狗，生活在加州桑塔·克拉拉山谷温暖的宅院里。1897 年前后克朗代克淘金热兴起，成千上万人涌向北极圈，需要大量强壮耐寒的雪橇犬。巴克被园丁助手曼</description>
+    </item>
+    <item>
+      <title>早晚状态差异</title>
+      <link>https://hanyudeye.github.io/wo/living/%E6%97%A9%E6%99%9A%E7%8A%B6%E6%80%81%E5%B7%AE%E5%BC%82.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E6%97%A9%E6%99%9A%E7%8A%B6%E6%80%81%E5%B7%AE%E5%BC%82.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:57:47 GMT</pubDate>
+      <description>早上雄心，晚上刷手机：不是意志力问题 早晨和晚上是两种完全不同的生理状态，却常常用同一套标准要求自己。 早晨：睡够了、皮质醇处于峰值、前额叶（负责规划与自控）满血，"想做一番事业"是 情绪性的 ，很廉价。 晚上：一天的决策与自控耗尽前额叶（决策疲劳 / 自我损耗），能量见底，大脑自动选择 最低成本、最高即时奖励 的事——刷手机、看视频，这是生理默认，不是道德失败。 报复性睡前拖延：白天没有做"自己</description>
+    </item>
+    <item>
+      <title>年任务</title>
+      <link>https://hanyudeye.github.io/wo/living/jobs.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/jobs.html</guid>
+      <pubDate>Fri, 27 Nov 2026 01:40:58 GMT</pubDate>
+      <description>年任务 app.cloudcone.com 服务器 每年 7月9号 续费 域名续费 2026 车辆检测 2028年2月前必须执行，不然会报废 您的小型汽车检验有效期至2022年02月28日，已连续2个周期未检验，按照《机动车强制报废标准规定》,连续3个机动车检验周期内未取得机动车检验合格标志的，应当强制报废，请尽快办理定期检验业务。 使用 江苏医保云 省内家庭共济 给母亲交医保，可以消费我医保的钱</description>
+    </item>
+    <item>
+      <title>读书笔记：《Z理论》——威廉·大内</title>
+      <link>https://hanyudeye.github.io/wo/books/Z%E7%90%86%E8%AE%BA-%E5%A8%81%E5%BB%89%E5%A4%A7%E5%86%85.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/Z%E7%90%86%E8%AE%BA-%E5%A8%81%E5%BB%89%E5%A4%A7%E5%86%85.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《Z理论》——威廉·大内 原文件： 《Z理论》.txt 。作者威廉·大内（William G. Ouchi），日裔美国管理学家，加州州立大学管理学教授，斯坦福企业管理硕士、芝加哥大学企业管理博士，多家《财富》500 强企业顾问；1973 年起专门研究日本企业管理。全书三部分：美日公司比较、从 A 到 Z 的十三个步骤、若干 Z 型组织案例与结论。 一、内容概述 全书从一张著名的对照表开始</description>
+    </item>
+    <item>
+      <title>读书笔记：《全球通史》——L·S·斯塔夫里阿诺斯</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%85%A8%E7%90%83%E9%80%9A%E5%8F%B2-%E6%96%AF%E5%A1%94%E5%A4%AB%E9%87%8C%E9%98%BF%E8%AF%BA%E6%96%AF.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%85%A8%E7%90%83%E9%80%9A%E5%8F%B2-%E6%96%AF%E5%A1%94%E5%A4%AB%E9%87%8C%E9%98%BF%E8%AF%BA%E6%96%AF.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《全球通史》——L·S·斯塔夫里阿诺斯 原文件： 《全球通史》.txt ，上下两卷合订。作者 L·S·斯塔夫里阿诺斯（L. S. Stavrianos），美国历史学家。上卷《1500 年以前的世界》二十章＋后记\"欧洲扩张前夕的世界\"；下卷《1500 年以来的世界》二十九章＋后记\"我们的黄金时代吗？\"。卷首有\"祖华归来专用\"字样，为网络整理本。 一、内容概述 作者给这本书定的任</description>
+    </item>
+    <item>
+      <title>读书笔记：《凡高传》（《渴望生活》）——欧文·斯通</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%87%A1%E9%AB%98%E4%BC%A0-%E6%AC%A7%E6%96%87%E6%96%AF%E9%80%9A.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%87%A1%E9%AB%98%E4%BC%A0-%E6%AC%A7%E6%96%87%E6%96%AF%E9%80%9A.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《凡高传》（《渴望生活》）——欧文·斯通 原文件： 凡高传.txt 。这是美国作家欧文·斯通（Irving Stone）1934 年的成名作 Lust for Life （《渴望生活》），中译本译者后记署"一九七六年除夕"。全书为前言、引子、八章，末尾有作者声明和译者后记、作者简介。书末作者自述：主要材料来自凡高写给弟弟泰奥的三卷书信，并循着凡高在荷兰、比利时、法国的足迹实地走访；"对话</description>
+    </item>
+    <item>
+      <title>读书笔记：《别和她说话》（正文标题《暗示》）——遇瑾，2014</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%88%AB%E5%92%8C%E5%A5%B9%E8%AF%B4%E8%AF%9D-%E9%81%87%E7%91%BE.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%88%AB%E5%92%8C%E5%A5%B9%E8%AF%B4%E8%AF%9D-%E9%81%87%E7%91%BE.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《别和她说话》（正文标题《暗示》）——遇瑾，2014 原文件： 《别和她说话》遇瑾.txt 。正文首页标题为《暗示》，作者署名"遇瑾2014"，共 114 章。 一、内容概述 叙事者 张一新 心理学本科毕业，因大四时一个疑问——"现实中资深心理学者能否干预甚至操控他人意识"——放弃读研，做了多年犯罪心理学相关工作。三十四岁那年，他在法制杂志社接下"谋杀犯罪预谋阶段的心理分析"课题，面访死</description>
+    </item>
+    <item>
+      <title>读书笔记：《唤醒心中的巨人》——安东尼·罗宾斯</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%94%A4%E9%86%92%E5%BF%83%E4%B8%AD%E7%9A%84%E5%B7%A8%E4%BA%BA-%E5%AE%89%E4%B8%9C%E5%B0%BC%E7%BD%97%E5%AE%BE%E6%96%AF.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%94%A4%E9%86%92%E5%BF%83%E4%B8%AD%E7%9A%84%E5%B7%A8%E4%BA%BA-%E5%AE%89%E4%B8%9C%E5%B0%BC%E7%BD%97%E5%AE%BE%E6%96%AF.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《唤醒心中的巨人》——安东尼·罗宾斯 原文件： 《唤醒心中的巨人》.txt 。书名页署"安东尼罗宾 著"，即 Awaken the Giant Within 的中译本。正文二十五章，后半部是一套按天推进的练习（情绪、健康、亲密关系、理财、时间、休息与娱乐、助人）。 一、内容概述 作者以一次飞行作开篇：直升机飞过格兰岱尔市，他认出十二年前自己当大楼管理员时开老爷金龟车上班的地方——那时"成</description>
+    </item>
+    <item>
+      <title>读书笔记：《国民财富的性质和原因的研究》（《国富论》）——亚当·斯密</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%9B%BD%E5%AF%8C%E8%AE%BA-%E4%BA%9A%E5%BD%93%E6%96%AF%E5%AF%86.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%9B%BD%E5%AF%8C%E8%AE%BA-%E4%BA%9A%E5%BD%93%E6%96%AF%E5%AF%86.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《国民财富的性质和原因的研究》（《国富论》）——亚当·斯密 原文件： 国富论.txt ，译者未署名（文字风格与郭大力、王亚南的经典译本一致），悠悠书吧整理版，4688 行。全书五篇：序论及全书设计 → 第一篇论劳动生产力增进及分配顺序 → 第二篇论资财的性质、蓄积和用途 → 第三篇论不同国家中财富的不同发展 → 第四篇论政治经济学体系 → 第五篇论君主或国家的收入。1776 年出版，现代</description>
+    </item>
+    <item>
+      <title>读书笔记：《忏悔录》——让-雅克·卢梭</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%BF%8F%E6%82%94%E5%BD%95-%E5%8D%A2%E6%A2%AD.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%BF%8F%E6%82%94%E5%BD%95-%E5%8D%A2%E6%A2%AD.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《忏悔录》——让 雅克·卢梭 原文件： 忏悔录.txt ，黎星译。卷首有译本序，正文十二章，卷末附远方的一篇评传性文字。此书不是晚年安坐书斋的回忆录，而是 1765—1770 年间卢梭在逃亡中写成的自辩之作：《爱弥儿》遭焚毁和通缉，瑞士、普鲁士属地莫蒂亚、圣彼得岛都容不下他，1765 年一本名为《公民们的感情》的小册子又攻击他的人格，于是他"怀着悲愤的心情"动笔。 一、内容概述 全书著名</description>
+    </item>
+    <item>
+      <title>读书笔记：《方与圆》——丁远峙</title>
+      <link>https://hanyudeye.github.io/wo/books/%E6%96%B9%E4%B8%8E%E5%9C%86-%E4%B8%81%E8%BF%9C%E5%B3%99.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%96%B9%E4%B8%8E%E5%9C%86-%E4%B8%81%E8%BF%9C%E5%B3%99.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《方与圆》——丁远峙 原文件： 方与圆.txt 。 注意文件名与内容不符 ：卷首前言明说"《方与圆》是关于人生的初级教程，这套书应该可以算做是中级教程"，并直接以"《方与圆2》正是这样一种情感和理性的洗礼"作结。所以这个文件实际是《方与圆 2》的前言与正文。结构为：序、前言"改变就在一瞬间"、第一章 打开内心里的改变之门、第二章 心灵的种子、第三章 生命力、第四章 保持思想的开放性、第五</description>
+    </item>
+    <item>
+      <title>读书笔记：《时间简史》——史蒂芬·霍金</title>
+      <link>https://hanyudeye.github.io/wo/books/%E6%97%B6%E9%97%B4%E7%AE%80%E5%8F%B2-%E9%9C%8D%E9%87%91.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%97%B6%E9%97%B4%E7%AE%80%E5%8F%B2-%E9%9C%8D%E9%87%91.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《时间简史》——史蒂芬·霍金 藏书中有两个文件： 时间简史 1 .txt （许明贤、吴忠超译，含完整十二章及爱因斯坦、伽利略、牛顿小传）和 时间简史.TXT （同一译本，另收霍金自写"感谢"和卡尔·沙冈"导言"，但章节标记不全、文末有截断符号与空字节）。本篇以 1 为主。霍金在"感谢"里说，1982 年在哈佛作洛伊伯演讲后决定写一本关于空间和时间的通俗读物；有人告诉他"书中的每个方程都会</description>
+    </item>
+    <item>
+      <title>读书笔记：《沉思录》——马可·奥勒留</title>
+      <link>https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《沉思录》——马可·奥勒留 原文件： 沉思录.txt ，何怀宏译。书名页作"一个罗马皇帝的人生思考：沉思录（精选）"。此本并非全本，而是"编辑推荐＋书评＋书摘/选段"的结构，正文按主题重新编排，与 original 十二卷次序不同。作者马可·奥勒留（121—180）是古罗马皇帝，在位近二十年，正值战乱、瘟疫、洪水、地震与边疆战事，这些文字大部分写于他在边疆行省的军营里， 是写给自己看的，</description>
+    </item>
+    <item>
+      <title>读书笔记：《激发无限的潜力》——安东尼·罗宾斯</title>
+      <link>https://hanyudeye.github.io/wo/books/%E6%BF%80%E5%8F%91%E6%97%A0%E9%99%90%E7%9A%84%E6%BD%9C%E5%8A%9B-%E5%AE%89%E4%B8%9C%E5%B0%BC%E7%BD%97%E5%AE%BE%E6%96%AF.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%BF%80%E5%8F%91%E6%97%A0%E9%99%90%E7%9A%84%E6%BD%9C%E5%8A%9B-%E5%AE%89%E4%B8%9C%E5%B0%BC%E7%BD%97%E5%AE%BE%E6%96%AF.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《激发无限的潜力》——安东尼·罗宾斯 原文件： 《激发无限的潜力》（安东尼 罗宾）.txt 。书名页作"激发无限潜力"，全书二十章。译序点明两大理论来源：马克斯韦尔·马尔茨《人性的开拓》的"自我意像"，以及格林德与班德勒的"神经语言课程"（NLP）与"内心储忆"理论，并把它译介为中文语境里的"革心"。这是《唤醒心中的巨人》的前作——后者多次回引本书的"必定成功公式"、米契尔的故事、心锚等</description>
+    </item>
+    <item>
+      <title>白鹿原</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%99%BD%E9%B9%BF%E5%8E%9F.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%99%BD%E9%B9%BF%E5%8E%9F.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>我读了你书架上那本《白鹿原》的原文，下面按「人生哲理」和「实用知识」两部分说，尽量都配上书里的具体情节和原句，方便你对照着读。 一、人生哲理 1. 「学为好人」——把人品当作最高目标 全书最核心的一句话。方升巡抚从朱先生的回信里取了「孺子愿学为好人」题成条幅送他；这帧条幅后来在两军对垒时竟成了朱先生的通行证。白嘉轩被县长请当参议员，回答也是：「嘉轩愿学为好人。自种自耕而食，自纺自织而衣，不愿也不会</description>
+    </item>
+    <item>
+      <title>读书笔记：《经济学原理》（全两卷）——阿尔弗雷德·马歇尔</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86-%E9%A9%AC%E6%AD%87%E5%B0%94.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86-%E9%A9%AC%E6%AD%87%E5%B0%94.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《经济学原理》（全两卷）——阿尔弗雷德·马歇尔 原文件： 经济学原理.txt ，朱志泰、陈良璧译，奇书网整理版。这是马歇尔 1890 年初版、身后多次修订的经典，新古典经济学的奠基之作； 与曼昆的同名教材完全是两本书 ：马歇尔是理论原创，曼昆是当代入门教科书。全书六篇，卷首有原著第一版序言（未署修订版次，但正文包含后来增补的内容）。 一、内容概述 全书六篇： 第一篇 ：绪论、经济学的实质</description>
+    </item>
+    <item>
+      <title>读书笔记：《缔造苹果神话》——杰弗里·扬</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%BC%94%E9%80%A0%E8%8B%B9%E6%9E%9C%E7%A5%9E%E8%AF%9D-%E6%9D%B0%E5%BC%97%E9%87%8C%C2%B7%E6%89%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%BC%94%E9%80%A0%E8%8B%B9%E6%9E%9C%E7%A5%9E%E8%AF%9D-%E6%9D%B0%E5%BC%97%E9%87%8C%C2%B7%E6%89%AC.html</guid>
+      <pubDate>Thu, 26 Nov 2026 22:23:45 GMT</pubDate>
+      <description>读书笔记：《缔造苹果神话》——杰弗里·扬 原文件： 《缔造苹果神话》作者 杰弗里 扬.txt 。一部关于史蒂夫·乔布斯的传记，全书分三部十三章：第一部"怒放与凋零"、第二部"新的开始"、第三部"东山再起"，另有序与尾声。叙事截止到 2005 年前后（尾声提到 2005 年 2 月 28 日苹果股票第三次分割）。 一、内容概述 全书以 2000 年 1 月旧金山莫斯克尼中心的苹果世界展示会开篇：乔布</description>
+    </item>
+    <item>
+      <title>computer</title>
+      <link>https://hanyudeye.github.io/wo/computer/computer.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/computer.html</guid>
+      <pubDate>Mon, 16 Nov 2026 09:19:24 GMT</pubDate>
+      <description>使用 抽象 和 现实 两种方式给计算机进行定义 抽象地说 计算机是一种 可编程的信息处理系统 ：它接收数据，依据指令对数据进行存储、运算或转换，再输出结果。它的关键不只是“算得快”，而是能通过不同程序完成不同任务。 现实地说 计算机是由处理器、内存、存储设备、输入输出设备等组成的机器。处理器执行程序指令，内存暂存正在使用的数据，存储设备长期保存信息，输入输出设备则让计算机与人或其他设备交换信息。操</description>
+    </item>
+    <item>
+      <title>r/LifeProTips 精华：哲理短篇</title>
+      <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-LifeProTips-%E7%94%9F%E6%B4%BB%E7%AA%8D%E9%97%A8.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-LifeProTips-%E7%94%9F%E6%B4%BB%E7%AA%8D%E9%97%A8.html</guid>
+      <pubDate>Mon, 16 Nov 2026 09:19:24 GMT</pubDate>
+      <description>r/LifeProTips 精华：哲理短篇 一些生活的真相，往往不是靠解释赢得理解，而是靠克制和温柔保住关系；也不是靠记忆强大，而是靠及时珍惜，让爱有地方落脚。 1. 少说，不是沉默，是尊重 很多人以为“说得越多，越能证明自己”，却忽略了一个事实：过多解释，往往不是沟通，而是焦虑在说话。你以为自己在解释，别人却可能只听到防御；你以为自己在澄清，别人却在判断你是否值得信任。真正成熟的沟通，不是把所有</description>
+    </item>
+    <item>
+      <title>✅ 江阴本地｜下午开工、每天约4小时（优先推荐，适配你还在做团购达人）</title>
+      <link>https://hanyudeye.github.io/wo/living/%E4%B8%8B%E5%8D%88%E5%B7%A5%E4%BD%9C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E4%B8%8B%E5%8D%88%E5%B7%A5%E4%BD%9C.html</guid>
+      <pubDate>Thu, 12 Nov 2026 09:22:52 GMT</pubDate>
+      <description>下面这些大多是 下午开工、每天大概4小时左右 的岗位，分靠谱程度给你整理，避开坑： 一、实体店类（最稳，线下） 1. 晚班奶茶/咖啡店员 一般14:00–18:00，刚好4小时；很多门店只招下午晚班兼职，负责点单、出餐、打扫，周末忙一点。 2. 餐饮晚班帮工（小吃店、烧烤店前厅） 15:00–19:00 或者16:00–20:00，择菜、传菜、收拾桌子，烧烤店很多只需要下午到傍晚这一段，不是通宵。</description>
+    </item>
+    <item>
+      <title>白鲸 · 主题与应用</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%99%BD%E9%B2%B8%C2%B7%E4%B8%BB%E9%A2%98%E4%B8%8E%E5%BA%94%E7%94%A8.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%99%BD%E9%B2%B8%C2%B7%E4%B8%BB%E9%A2%98%E4%B8%8E%E5%BA%94%E7%94%A8.html</guid>
+      <pubDate>Wed, 11 Nov 2026 09:11:53 GMT</pubDate>
+      <description>白鲸 · 主题与应用 《Moby Dick; or, The Whale》，Herman Melville，1851。 一句话： 这是一本讲"执念"的书，但真正锋利的地方在于——它同时把执念写成了最伟大和最毁灭的东西。 适读人群：被某个目标绑架过的人；做产品/创业时被行业共识牵着走的人。 序：先说清它是什么 这不是冒险小说。它没有"打怪升级"，甚至没有胜利。Ahab 死了，全船陪葬，唯一幸存的是叙</description>
+    </item>
+    <item>
+      <title>经济的本质</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Wed, 11 Nov 2026 09:11:53 GMT</pubDate>
+      <description>经济的本质 经济学研究的不是钱，而是人如何在有限中选择，如何与他人交换，又如何把今天的资源变成明天的生活。 稀缺，使选择有了代价 时间、土地、金钱与人的注意力，都有尽头。 选择一样，就意味着放下另一样；没有写在账单上的放弃，也仍是成本。 所以，衡量一个选择，不只看得到了什么，也要看为它失去了什么。 价格，是彼此相遇的语言 卖者希望卖得更好，买者希望买得更值。 价格让相反的愿望相遇，也把稀缺、需求与</description>
+    </item>
+    <item>
+      <title>富爸爸系列对个人的参考和应用</title>
+      <link>https://hanyudeye.github.io/wo/books/%E9%87%91%E8%9E%8D%E7%9F%A5%E8%AF%86.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E9%87%91%E8%9E%8D%E7%9F%A5%E8%AF%86.html</guid>
+      <pubDate>Wed, 11 Nov 2026 09:11:53 GMT</pubDate>
+      <description>一、富爸爸系列 — 财商与思维转变 核心教义： 你为钱工作，还是钱为你工作？ 资产 vs 负债 资产 ：把钱放进你口袋的东西（股票、出租房产、生意、知识产权） 负债 ：把钱从你口袋拿走的东西（自住房、车贷、消费贷、信用卡债） 穷人中产买负债（以为是资产），富人只买资产 财务自由的公式： 被动收入 日常支出 四大象限（ESBI） 象限 含义 特点 E（Employee） 雇员 用时间换钱，稳定但有上</description>
+    </item>
+    <item>
+      <title>2001：太空奥德赛 · 读书笔记</title>
+      <link>https://hanyudeye.github.io/wo/books/2001%E5%A4%AA%E7%A9%BA%E5%A5%A5%E5%BE%B7%E8%B5%9B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/2001%E5%A4%AA%E7%A9%BA%E5%A5%A5%E5%BE%B7%E8%B5%9B.html</guid>
+      <pubDate>Mon, 09 Nov 2026 09:30:04 GMT</pubDate>
+      <description>2001：太空奥德赛 · 读书笔记 《2001：A Space Odyssey》， 英 阿瑟·克拉克（Arthur C. Clarke）著，1968 年出版，与库布里克同名电影同步创作（先有剧本雏形，小说与电影互相渗透）。 一句话： 人类不是进化的主角，只是被"更高级文明"观察、引导、并等待毕业的课题。 一、全书四幕速览 幕 时间/地点 发生了什么 1. 采骨棒的人 400 万年前，非洲 神秘立石</description>
+    </item>
+    <item>
+      <title>引言</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/01-%E5%BC%95%E8%A8%80.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/01-%E5%BC%95%E8%A8%80.html</guid>
+      <pubDate>Sat, 07 Nov 2026 05:49:54 GMT</pubDate>
+      <description>引言 如果我讲的这一段你听过，就打断我。一群才华横溢的大学生坐在宿舍里，正在发明未来。他们无视边界，凭借新技术和青春热情，从零开始建立一家新公司。早期的成功让他们得以融资，并把一款惊艳的新产品推向市场。他们聘请朋友，组建起一支全明星团队，然后向全世界叫板：谁敢来阻挡他们。 有一个好产品 十年、几家创业公司之前，那个人就是我，正在建立我的第一家公司。我尤其记得当年的一个瞬间：我意识到我的公司将要失败</description>
+    </item>
+    <item>
+      <title>精益创业</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/00-%E5%89%8D%E8%A8%80%E4%B8%8E%E7%89%88%E6%9D%83.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/00-%E5%89%8D%E8%A8%80%E4%B8%8E%E7%89%88%E6%9D%83.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>精益创业 对《精益创业》的赞誉 “《精益创业》讲的不仅是如何打造一家更成功的创业企业；它讲的是我们能从这些企业身上学到什么，从而改善我们几乎所做的一切。我能想象把精益创业的原则应用到政府项目、医疗保健，以及解决世界的重大难题上。归根结底，它回答的是这样一个问题：我们怎样才能更快地弄清什么方法有效，并抛弃那些无效的做法？” —— Tim O'Reilly，O'Reilly Media 首席执行官 “</description>
+    </item>
+    <item>
+      <title>精益创业（The Lean Startup）</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/00-%E7%9B%AE%E5%BD%95%E4%B8%8E%E8%AF%B4%E6%98%8E.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/00-%E7%9B%AE%E5%BD%95%E4%B8%8E%E8%AF%B4%E6%98%8E.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>精益创业（The Lean Startup） Eric Ries 著 · 中文翻译（个人学习用） 目录 前言与版权 00 前言与版权.md 引言 01 引言.md 第一部分 愿景 第 1 章 开始 02 第1章 开始.md 第 2 章 定义 03 第2章 定义.md 第 3 章 学习 04 第3章 学习.md 第 4 章 实验 05 第4章 实验.md 第二部分 驾驭 第 5 章 飞跃 06 第5</description>
+    </item>
+    <item>
+      <title>第一部分 愿景</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/02-%E7%AC%AC1%E7%AB%A0-%E5%BC%80%E5%A7%8B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/02-%E7%AC%AC1%E7%AB%A0-%E5%BC%80%E5%A7%8B.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第一部分 愿景 第 1 章 开始 创业管理 建立一家创业公司是一项机构建设的事业，因此必然涉及管理。这一点常常让有志于创业的人感到意外，因为在他们心目中，“创业公司”和“管理”这两个词的关联可谓截然对立。创业者有理由警惕在创业初期就套用传统的管理做法，担心这会招来官僚主义，或者扼杀创造力。 几十年来，创业者一直试图把自己那些独特问题这块方枘，硬塞进一般管理这个圆凿里。结果，许多创业者采取了“放手去</description>
+    </item>
+    <item>
+      <title>第 2 章 定义</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/03-%E7%AC%AC2%E7%AB%A0-%E5%AE%9A%E4%B9%89.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/03-%E7%AC%AC2%E7%AB%A0-%E5%AE%9A%E4%B9%89.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 2 章 定义 创业者究竟是谁？ 当我周游世界讲述精益创业时，我常常惊讶地发现，听众中有些人显得格格不入。除了我遇到的那些比较传统的创业公司创业者之外，这些人多为总经理，大多在非常大的公司工作，被委以创建新事业或产品创新的任务。他们精通组织政治：他们知道如何组建拥有独立损益表（P&amp;L）的自治部门，也知道如何保护有争议的团队不被公司高层干预。最令人惊讶的是，他们都是远见者。和我合作多年的创业公司创</description>
+    </item>
+    <item>
+      <title>第 3 章 学习</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/04-%E7%AC%AC3%E7%AB%A0-%E5%AD%A6%E4%B9%A0.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/04-%E7%AC%AC3%E7%AB%A0-%E5%AD%A6%E4%B9%A0.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 3 章 学习 作为一名创业者，没有什么比这个问题更折磨我了：我的公司是否正在朝着创建一门成功业务的方向取得进展？作为工程师、后来又作为管理者，我习惯于这样衡量进展：确保我们的工作按计划推进、质量过硬、成本大致符合预期。 在做了多年创业者之后，我开始对这种衡量进展的方式感到担忧。万一我们辛辛苦苦造出来的东西根本没人想要呢？那样的话，即使我们按时、按预算完成，又有什么意义？每天下班回家时，我唯一能</description>
+    </item>
+    <item>
+      <title>第 4 章 实验</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/05-%E7%AC%AC4%E7%AB%A0-%E5%AE%9E%E9%AA%8C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/05-%E7%AC%AC4%E7%AB%A0-%E5%AE%9E%E9%AA%8C.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 4 章 实验 我遇到过许多创业公司，它们都在艰难地试图回答以下问题：我们应该听取哪些客户的意见，如果有的话？在我们可能打造的众多功能中，应该如何排定优先级？哪些功能对产品的成功至关重要，哪些只是辅助性的？什么可以安全地改变，什么可能会激怒客户？什么可能取悦今天的客户，却以牺牲明天的客户为代价？我们接下来应该做什么？ 这些正是团队在遵循"先把产品发出去，看看会发生什么"的计划时难以回答的问题。我</description>
+    </item>
+    <item>
+      <title>第二部分 驾驭</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/06-%E7%AC%AC5%E7%AB%A0-%E9%A3%9E%E8%B7%83.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/06-%E7%AC%AC5%E7%AB%A0-%E9%A3%9E%E8%B7%83.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第二部分 驾驭 愿景如何通向驾驭 从根本上说，创业公司是一种催化剂，它把想法转化为产品。当顾客与这些产品互动时，他们会产生反馈和数据。反馈既有定性的（比如他们喜欢什么、不喜欢什么），也有定量的（比如有多少人在使用它、觉得它有价值）。正如我们在第一部分看到的，创业公司打造的产品其实都是实验；而关于如何建立可持续业务的认知，正是这些实验的成果。对创业公司而言，这种信息远比美元、奖项或媒体提及更重要，因</description>
+    </item>
+    <item>
+      <title>第 6 章 测试</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/07-%E7%AC%AC6%E7%AB%A0-%E6%B5%8B%E8%AF%95.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/07-%E7%AC%AC6%E7%AB%A0-%E6%B5%8B%E8%AF%95.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 6 章 测试 Groupon 是史上增长最快的公司之一。它的名字来自 "group coupons"（团购优惠券），这个巧妙的点子催生了整个社交电商模仿者产业。然而，它并非一开始就成功。当顾客第一次接受 Groupon 的团购时，只有区区二十人购买了公司芝加哥办公室一楼一家餐厅的比萨买一送一优惠——这算不上什么改变世界的大事。 事实上，Groupon 最初根本不是要做电商。创始人 Andrew</description>
+    </item>
+    <item>
+      <title>第 7 章 衡量</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/08-%E7%AC%AC7%E7%AB%A0-%E8%A1%A1%E9%87%8F.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/08-%E7%AC%AC7%E7%AB%A0-%E8%A1%A1%E9%87%8F.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 7 章 衡量 在一开始，创业公司不过是一张纸上的一份模型。商业计划书里的财务数据，包含了对公司预期能吸引多少客户、会花掉多少钱、又能带来多少收入和利润的种种预测。这是一种理想状态，通常与创业公司早期所处的现实相去甚远。 创业公司的职责是：（1）严格地测量自己此刻究竟身处何处，直面评估所揭示的残酷事实；然后（2）设计实验，学习如何让真实的数字更接近商业计划书所反映的理想状态。 大多数产品——即使</description>
+    </item>
+    <item>
+      <title>第 8 章 转型还是坚持</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/09-%E7%AC%AC8%E7%AB%A0-%E8%BD%AC%E5%9E%8B%E8%BF%98%E6%98%AF%E5%9D%9A%E6%8C%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/09-%E7%AC%AC8%E7%AB%A0-%E8%BD%AC%E5%9E%8B%E8%BF%98%E6%98%AF%E5%9D%9A%E6%8C%81.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 8 章 转型还是坚持 每一位创业者在开发成功产品的过程中，最终都会面临一个压倒性的挑战：决定什么时候转型，什么时候坚持。前面讨论的一切，都是为回答一个看似简单的问题所做的铺垫：我们是否取得了足够的进展，足以相信最初的战略假设是正确的，还是说我们需要做出重大改变？这种改变就叫作转型：一种结构化的方向修正，旨在检验关于产品、战略和增长引擎的新的根本假设。 由于精益创业建立在科学方法论之上，人们常常</description>
+    </item>
+    <item>
+      <title>第三部分 加速</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/10-%E7%AC%AC9%E7%AB%A0-%E5%B0%8F%E6%89%B9%E9%87%8F.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/10-%E7%AC%AC9%E7%AB%A0-%E5%B0%8F%E6%89%B9%E9%87%8F.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第三部分 加速 发动引擎 创业公司面临的大多数决策都不是非黑即白的。你应该多久发布一次产品？有没有理由按周发布，而不是按天、按季度或按年发布？产品发布会产生额外开销，因此从效率的角度看，频繁发布意味着留给打造产品的时间更少。然而，等待太久才发布，可能导致最大的浪费：做出没人想要的东西。 为了迎接成功，公司应该在早期投入多少时间和精力来建设基础设施和做规划？投入太多，你会浪费本可以用来学习的宝贵时间</description>
+    </item>
+    <item>
+      <title>第 10 章 增长</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/11-%E7%AC%AC10%E7%AB%A0-%E5%A2%9E%E9%95%BF.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/11-%E7%AC%AC10%E7%AB%A0-%E5%A2%9E%E9%95%BF.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 10 章 增长 我最近在一天之内遇到了两家来找我咨询的创业公司。就业务类型而言，它们再不同不过了。第一家正在开发一个交易市场，帮助收藏品爱好者彼此连接。这些人都是电影、动漫或漫画的硬核粉丝，他们努力收集与自己喜爱的角色相关的玩具及其他周边商品，以求凑齐完整的收藏。这家创业公司希望与 eBay 这样的线上市场，以及附属于漫展和其他粉丝聚会的线下市场展开竞争。 第二家创业公司向企业客户销售数据库软</description>
+    </item>
+    <item>
+      <title>第 11 章 适应</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/12-%E7%AC%AC11%E7%AB%A0-%E9%80%82%E5%BA%94.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/12-%E7%AC%AC11%E7%AB%A0-%E9%80%82%E5%BA%94.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 11 章 适应 当我担任 IMVU 的 CTO 时，大部分时间里我都以为自己干得不错。我建立起了一个敏捷的工程组织，我们正在成功地试验那些后来被称为「精益创业」的技术。然而，有那么几次，我猛然意识到自己正在把工作搞砸。对于一个成就导向的人来说，这让人极其措手不及。最糟糕的是，没有人会给你发一份通知。如果真有这么一份通知，它大概会是这样写的： 亲爱的 Eric： 恭喜你！你过去在这家公司所做的那</description>
+    </item>
+    <item>
+      <title>第 12 章 创新</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/13-%E7%AC%AC12%E7%AB%A0-%E5%88%9B%E6%96%B0.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/13-%E7%AC%AC12%E7%AB%A0-%E5%88%9B%E6%96%B0.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 12 章 创新 传统观念认为，当公司变得越来越大时，它们不可避免地会丧失创新、创造和增长的能力。我相信这种看法是错的。随着创业公司的成长，创业者可以建立起这样的组织：它懂得如何平衡现有客户的需求，与寻找新客户、管理现有业务线、探索新商业模式这些挑战——而且是同时兼顾。并且，只要他们愿意改变自己的管理哲学，我相信即便是大型的老牌公司也能完成这一转变，转向我所说的"投资组合思维"（portfoli</description>
+    </item>
+    <item>
+      <title>第 13 章 结语：杜绝浪费</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/14-%E7%AC%AC13%E7%AB%A0-%E7%BB%93%E8%AF%AD-%E6%9D%9C%E7%BB%9D%E6%B5%AA%E8%B4%B9.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/14-%E7%AC%AC13%E7%AB%A0-%E7%BB%93%E8%AF%AD-%E6%9D%9C%E7%BB%9D%E6%B5%AA%E8%B4%B9.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 13 章 结语：杜绝浪费 今年是 Frederick Winslow Taylor 的《科学管理原理》首次出版一百周年，该书于 1911 年问世。科学管理运动改变了二十世纪的进程，它使今天我们习以为常的巨大繁荣成为可能。Taylor 实际上发明了我们如今单纯称之为「管理」的东西：提高单个工人的效率、例外管理（只关注那些出乎意料的好结果或坏结果）、把工作标准化为任务、任务加奖金的薪酬制度，以及—</description>
+    </item>
+    <item>
+      <title>第 14 章 加入这场运动</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/15-%E7%AC%AC14%E7%AB%A0-%E5%8A%A0%E5%85%A5%E8%BF%99%E5%9C%BA%E8%BF%90%E5%8A%A8.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/15-%E7%AC%AC14%E7%AB%A0-%E5%8A%A0%E5%85%A5%E8%BF%99%E5%9C%BA%E8%BF%90%E5%8A%A8.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>第 14 章 加入这场运动 过去几年里，精益创业运动已经走向全球。可供有抱负的创业者使用的资源数量多得惊人。在这里，我会尽力只列出少数几个最好的活动、书籍和博客，供进一步阅读和进一步实践。剩下的就靠你自己了。阅读是好的，行动更好。 最重要的资源是本地资源。你必须身处硅谷才能找到其他创业者分享想法和挣扎的日子已经一去不复返了。然而，嵌入一个创业生态系统仍然是创业的重要组成部分。变化在于，这些生态系统</description>
+    </item>
+    <item>
+      <title>尾注</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/16-%E5%B0%BE%E6%B3%A8.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/16-%E5%B0%BE%E6%B3%A8.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>尾注 说明：文献条目中的书名、作者、出版社与网址保留原文；仅注释性说明译为中文。原文 OCR 中明显的网址拼写错误（如 .eom 、 httD ）已按语义修正。 引言 1. 要查看精益创业聚会的最新列表或寻找你附近的活动，见 http://lean startup.meetup.com 或 Lean Startup Wiki：http://leanstartup.pbworks.com/Meetu</description>
+    </item>
+    <item>
+      <title>披露、致谢与作者简介</title>
+      <link>https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/17-%E6%8A%AB%E9%9C%B2%E8%87%B4%E8%B0%A2%E4%B8%8E%E4%BD%9C%E8%80%85%E7%AE%80%E4%BB%8B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/the-lean-startup-zh/17-%E6%8A%AB%E9%9C%B2%E8%87%B4%E8%B0%A2%E4%B8%8E%E4%BD%9C%E8%80%85%E7%AE%80%E4%BB%8B.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:16:31 GMT</pubDate>
+      <description>披露、致谢与作者简介 披露 我曾以顾问、咨询师或投资者的身份，与本书提到的以下公司合作。我与它们每一家都存在关系或股权利益。 Aardvark IMVU Dropbox Intuit Food on the Table Votizen Grockit Wealthfront 我还通过自己与风险投资公司的关系，在其他公司中拥有利益。我曾作为顾问或有限合伙人投资或合作过以下机构。通过这些机构，我在上述</description>
+    </item>
+    <item>
+      <title>在 WSL2 Ubuntu 中安装 Docker</title>
+      <link>https://hanyudeye.github.io/wo/computer/wsl2-docker.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/wsl2-docker.html</guid>
+      <pubDate>Tue, 03 Nov 2026 06:54:23 GMT</pubDate>
+      <description>在 WSL2 Ubuntu 中安装 Docker 推荐直接安装 Docker Engine（不必用 Docker Desktop），适用于 WSL2 里的 Ubuntu。 一、安装 Docker Engine bash sudo apt update sudo apt install y ca certificates curl gnupg sudo install m 0755 d /etc/a</description>
+    </item>
+    <item>
+      <title>写作上的成功</title>
+      <link>https://hanyudeye.github.io/wo/living/success.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/success.html</guid>
+      <pubDate>Tue, 03 Nov 2026 05:16:38 GMT</pubDate>
+      <description>写作上的成功 多年来，我在写作上取得了一些成功： 撰写过 50 多篇内容/教程。 售出过价值 0 的数字产品。😊 我的站点 http://www.aming.xyz https://hanyudeye.github.io/wo/ 退休与旅行计划 从 2024 年接触到 FIRE 的信息，现在开始储备资金进行退休计划；此外还有旅行计划，需要花很多钱，计划卖掉一个安置房。 &lt;div align="ri</description>
+    </item>
+    <item>
+      <title>邻家的百万富翁 The Millionaire Next Door</title>
+      <link>https://hanyudeye.github.io/wo/books/%E9%82%BB%E5%AE%B6%E7%9A%84%E7%99%BE%E4%B8%87%E5%AF%8C%E7%BF%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E9%82%BB%E5%AE%B6%E7%9A%84%E7%99%BE%E4%B8%87%E5%AF%8C%E7%BF%81.html</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>《隔壁的百万富翁：美国富人的惊人秘密》是托马斯·J·斯坦利 和 威廉·丹科 于 1996 年共同撰写的一本书。该书汇集了两位作者对美国百万富翁的调查研究成果。 作者们比较了那些被他们称为 "UAWs"（财富累积不足的人）和 "PAWs"（财富积累惊人的人）的行为特征。他们发现，百万富翁大多集中在中产阶级，生活方式和你想象中的"富人"完全不一样。 一句话结论 财富不是收入，而是"留下的"；大多数百万</description>
+    </item>
+    <item>
+      <title>善用搜索引擎找商机</title>
+      <link>https://hanyudeye.github.io/wo/startup/%E5%96%84%E7%94%A8%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E6%89%BE%E5%95%86%E6%9C%BA.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/startup/%E5%96%84%E7%94%A8%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E6%89%BE%E5%95%86%E6%9C%BA.html</guid>
+      <pubDate>Mon, 02 Nov 2026 08:56:37 GMT</pubDate>
+      <description>善用搜索引擎找商机 Google 关键词 site:com ：锁定目标站点/行业 关键词 filetype:pdf ：找公开报告、方案、白皮书 关键词 intitle:教程 ：看行业教程/流量入口 关键词 inurl:blog ：筛选博客与内容型站点 关键词 after:2024 01 01 before:2025 12 31 ：看最近 1 年的趋势 关键词 "痛点" OR "需求" OR "解决</description>
+    </item>
+    <item>
+      <title>2026-10-30-deciding-to-be-better</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-30-deciding-to-be-better.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-30-deciding-to-be-better.html</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>如何变好 人生是你自己的责任 走路是最被低估的自我修复工具</description>
+    </item>
+    <item>
+      <title>2026-10-30-vincent-van-gogh</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-30-vincent-van-gogh.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-30-vincent-van-gogh.html</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>适用AI 制作的梵高的人生经历 博里纳日矿区 ./images/博里纳日矿区.png 阿尔勒向日葵 ./images/阿尔勒向日葵.png 圣雷米的星夜 ./images/圣雷米星夜.png 奥维尔的麦田 ./images/奥维尔麦田.png</description>
+    </item>
+    <item>
+      <title>e</title>
+      <link>https://hanyudeye.github.io/wo/living/e.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/e.html</guid>
+      <pubDate>Thu, 29 Oct 2026 09:21:14 GMT</pubDate>
+      <description>晚上认认真真地工作 2026 10 14 看书，写作 2026 10 15 灵活就业社保制度看了真令人气愤 我这个人心理变态怎么办 别急着给自己贴“心理变态”的标签，先从每天一个可控的小行动开始，如果异常想法或行为持续困扰你、影响生活，就找专业心理咨询师或精神科医生评估。 有些人是如何自我毁灭的 一个人往往不是突然自我毁灭的，而是在一次次短期满足、逃避现实和否定自己中，逐渐消耗掉生活的可能性。 常</description>
+    </item>
+    <item>
+      <title>外国工作</title>
+      <link>https://hanyudeye.github.io/wo/living/%E5%A4%96%E5%9B%BD%E5%B7%A5%E4%BD%9C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E5%A4%96%E5%9B%BD%E5%B7%A5%E4%BD%9C.html</guid>
+      <pubDate>Thu, 29 Oct 2026 09:21:14 GMT</pubDate>
+      <description>boss和市面上所有的招聘软件，甚至小红书，广投外派，基本流程就是，线上面试（包含测试英语），背调公司，等签证办下来公司买机票，拿机票去打黄色疫苗获得小黄本，整理行李和家人告别，然后飞过去。不过值得注意的一点是我以为他的英语测试就是中国人用英语来测试你的英语可以说是刁难吧（不懂为什么芝麻人对自己人就是这么苛刻），但是他让我跟当地的黑人直接进行了面聊，这是我没想到的。 Tips:如果面到有班味的人那</description>
+    </item>
+    <item>
+      <title>reflect</title>
+      <link>https://hanyudeye.github.io/wo/living/reflect.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/reflect.html</guid>
+      <pubDate>Wed, 28 Oct 2026 11:26:16 GMT</pubDate>
+      <description>去外国生活一定幸福吗 不是，消极悲观的情绪，在哪里都不幸福，要改变在悲观环境消极的情绪 什么精神状态，人会感觉幸福 是一种稳定的精神状态 1. 接纳当下 2. 正念 3. 适度投入，心流 4. 有方向感 5. 感恩大自然和外部环境 6. 不再总是和别人比较 7. 接受自己无法控制的事情 8. 拥有可以持续投入的事情 学习一门语言。 阅读和研究感兴趣的问题。 做一个小程序。 做饭、种植、画画。 规律</description>
+    </item>
+    <item>
+      <title>2026-10-28-bloger-friend-values</title>
+      <link>https://hanyudeye.github.io/wo/record/2026-10-28-bloger-friend-values.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/record/2026-10-28-bloger-friend-values.html</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>开发者 Niki 的个人价值观清单，本质上是一份“人生原则/行为准则”。我把它归纳成几个核心主题： 1. 善良与同理心 不伤害动物，不食用动物肉类。 尽可能支持动物福利事业。 理解他人立场，对人保持同情心。 不刻意伤害别人，不轻易与人决裂。 感激别人给予的爱、帮助与付出。 2. 自由高于一切 保持个人自由，只要不伤害他人，就去做真正想做的事。 不轻易为了别人或环境妥协自己的核心价值观。 关系应该让</description>
+    </item>
+    <item>
+      <title>money</title>
+      <link>https://hanyudeye.github.io/wo/do/money.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/money.html</guid>
+      <pubDate>Tue, 27 Oct 2026 09:31:14 GMT</pubDate>
+      <description>可以使用的资产，这些资产是我用改变习惯获得的 2026 10月 10.22 ￥ 20 10.23 25 10.27 10 ，熬夜两次了，买菜花完了</description>
+    </item>
+    <item>
+      <title>2026-10-27-different-information</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-27-different-information.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-27-different-information.html</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+      <description>看reddit 可以到不同的有用的投资资讯 环境真的能影响效率，找一同学习的人？ 个人博客： search personal blog</description>
+    </item>
+    <item>
+      <title>2026-10-27-law-of-attraction</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-27-law-of-attraction.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-27-law-of-attraction.html</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+      <description>吸引力法则（概念解释）：the belief that positive or negative thoughts bring corresponding experiences into a person's life（积极或消极的想法会吸引相应的人生经历） 通过 《死亡诗社》中男主散发的魅力，说明 勇敢去做，做爱好的事情，能吸引别人。而这种行为不一定非要商业行为，但会间接有商业利益/或友情利益</description>
+    </item>
+    <item>
+      <title>2026-10-26-daily-schedule</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-26-daily-schedule.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-26-daily-schedule.html</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>我看到有个博主，每天工作 5个小时，然后连续玩10个小时，20 22:30 才准备睡觉 7:00：起床；洗澡；散步、锻炼身体、喂狗；煮咖啡 7:45 – 13:45：连续不断的上午工作时间 在办公桌前吃午餐。通常都是切碎的沙拉或千层饼 2 – 3：和我的狗一起散步、放松。这段时间，我也会和朋友一起散步，或者通过电话开会。 3 – 6:30：属于“非结构化时间”。可以用来小睡、社交、冥想、锻炼、阅读</description>
+    </item>
+    <item>
+      <title>保持头脑清醒</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-26-stay-clear-headed.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-26-stay-clear-headed.html</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>保持头脑清醒需要 运动，阳光，说话，思维，晚上早睡 多方面综合作用才行 实践 早晨下楼 运动10分钟，慢跑，阴天在家光疗10分钟</description>
+    </item>
+    <item>
+      <title>english</title>
+      <link>https://hanyudeye.github.io/wo/living/english.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/english.html</guid>
+      <pubDate>Thu, 22 Oct 2026 23:06:21 GMT</pubDate>
+      <description>When the cost of fuel and food becomes a real expense for the middle class ,there's trouble, and we are far past that now. 当燃料和食物价格成为中产阶级的一项真正开支时，问题就出现了，而我们现在已经远远超过那个阶段</description>
+    </item>
+    <item>
+      <title>我总是喜欢盯着人家的缺点看，怎么改变</title>
+      <link>https://hanyudeye.github.io/wo/living/positive.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/positive.html</guid>
+      <pubDate>Thu, 22 Oct 2026 03:25:37 GMT</pubDate>
+      <description>我总是喜欢盯着人家的缺点看，怎么改变 这通常不是“你刻薄”，而是一种 自动化的负面注意偏向 ：大脑很容易扫描别人身上的异常、缺陷、不一致，然后迅速形成判断。 真正有效的改变不是强迫自己“只看优点”，而是训练自己从 自动评价 切换到 观察—理解—选择 。 1. 先抓住一个关键瞬间 你看到别人一个缺点时，大脑可能是： “他说话怎么这么讨厌。” “这个人怎么这么没素质。” “她怎么这么胖。” “这个人能</description>
+    </item>
+    <item>
+      <title>2026-10-22-good-soft</title>
+      <link>https://hanyudeye.github.io/wo/computer/2026-10-22-good-soft.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/2026-10-22-good-soft.html</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>离线翻译 pip install argostranslate argostranslategui argos translate gui 鼠标手势 https://github.com/yingDev/WGestures/releases 翻译 libretranslate 更新模块 libretranslate update models load only zh,en host 0.0.0.</description>
+    </item>
+    <item>
+      <title>2026-10-22-set-up-the-kitchen</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-22-set-up-the-kitchen.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-22-set-up-the-kitchen.html</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>可以在厨房 1. 放置一个快递架那种的柜子，摆放厨房用具 2. 放置一个小巧的不锈钢切菜台</description>
+    </item>
+    <item>
+      <title>英语日常对话手册 · 美剧口语地道表达</title>
+      <link>https://hanyudeye.github.io/wo/living/daily-english-conversation.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/daily-english-conversation.html</guid>
+      <pubDate>Wed, 21 Oct 2026 09:30:44 GMT</pubDate>
+      <description>英语日常对话手册 · 美剧口语地道表达 参考《老友记》《生活大爆炸》《摩登家庭》《办公室》等美剧的真实对话，逐句配中文翻译。 难度对标雅思口语 6.5 分以上（目标是 7.5），重点不是「能说」，而是「说得地道、说得高级」。 用法建议：先遮住中文复述英文，再对照；每章挑 5 句必须吃透，攒成自己的「口语弹药库」。 序：为什么用美剧练口语？ 雅思口语考的就是「日常话题的深度表达」。美剧的对话恰好覆盖</description>
+    </item>
+    <item>
+      <title>原则-饮食简单健康</title>
+      <link>https://hanyudeye.github.io/wo/living/diet.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/diet.html</guid>
+      <pubDate>Wed, 21 Oct 2026 09:09:46 GMT</pubDate>
+      <description>原则 饮食简单健康 盆栽番茄极简步骤 1. 育苗 ：种子温水泡6h，埋土0.5cm，保湿出苗。 2. 上盆 ：小苗4片真叶移栽，盆≥20cm，土：园土+腐叶土+有机肥。 3. 养护 ：全日照，土表干了再浇透，忌积水烂根。 4. 搭架 ：苗高20cm插杆绑蔓，打掉底部侧芽。 5. 追肥 ：开花磷钾肥，结果薄肥勤施。 6. 采收 ：果皮转红即可采摘。 塑料瓶简易滴灌 1. 瓶底/瓶盖扎3～5个细小孔 </description>
+    </item>
+    <item>
+      <title>种菜</title>
+      <link>https://hanyudeye.github.io/wo/living/grow-vegetables.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/grow-vegetables.html</guid>
+      <pubDate>Wed, 21 Oct 2026 09:09:46 GMT</pubDate>
+      <description>种菜 自家几分地的实战记录：虫害处理 + 小型农机具选型。 地下害虫防治 先诊断：地上症状 → 地下凶手 傍晚或天刚亮 带手电，找一棵倒伏的苗， 从断口往下挖 3 8cm 看虫。 症状 凶手 特征 茎基部被咬断、 断口整齐 ，苗倒在旁边 地老虎（地蚕、切根虫） 夜出土咬断苗并拖回洞里 苗萎蔫但 没断 ，根被咬断，断口整齐 蛴螬（金龟子幼虫） 肥厚乳白"C"形，头褐，8cm 左右 根部咬成 乱麻状 </description>
+    </item>
+    <item>
+      <title>myfirstpage</title>
+      <link>https://hanyudeye.github.io/wo/books/myfirstpage.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/myfirstpage.html</guid>
+      <pubDate>Wed, 21 Oct 2026 07:32:55 GMT</pubDate>
+      <description>刻意做笔记不如别做，而且笔记本身就无需多做，重要的是记忆和思考。 我的笔记太多的说教了，不是说不能说教，而且没有给出科学的观点进行说教</description>
+    </item>
+    <item>
+      <title>2026-10-21-100-worthwhile-things-to-do-to-improve-life</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-100-worthwhile-things-to-do-to-improve-life.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-100-worthwhile-things-to-do-to-improve-life.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>我整理的一份 “改善生活的100件值得做的事情” ，它会涵盖健康、心态、技能、人际、财务、环境等不同方面，让生活变得更充实、有序、幸福。 健康与身体 习惯养成 1. 每天保证7–8小时高质量睡眠 作为生物，动物，必须睡觉，才能保证每天或者的能力，休息和食物是每日精力的能量来源 2. 每天喝足够的水（约 1500–2000ml） 3杯500ml 的水 3. 早上起床先喝一杯温水 4. 每天进行至少2</description>
+    </item>
+    <item>
+      <title>2026-10-21-change-habits</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-change-habits.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-change-habits.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>给自己点压力，也给自己点放松 人生是一场探索，也是一场体验 如果我用体验的心态生活，我会感受到生活的美好 如果坏习惯已经养成，要改变下环境，能更好地改变</description>
+    </item>
+    <item>
+      <title>2026-10-21-do-exercise</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-do-exercise.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-do-exercise.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>投资健康更重要</description>
+    </item>
+    <item>
+      <title>2026-10-21-give-a-name-to-blog-file</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-give-a-name-to-blog-file.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-give-a-name-to-blog-file.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>给博客文章命名的规则为 日期 内容标题.md 例如 plaintext 2026 10 21 tempered glass film dust remove.md 2026 10 21 business license cancel tax notice.md 2026 10 20 carbohydrate chronic inflammation test.md</description>
+    </item>
+    <item>
+      <title>2026-10-21-intermittent-rest</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-intermittent-rest.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-intermittent-rest.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>番茄时钟，对办公人员，可以有时间反思上个时间的工作，还有就是护眼，深呼吸，伸展，喝水 改变这些习惯，都可以获取资产</description>
+    </item>
+    <item>
+      <title>2026-10-21-keep-investing</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-keep-investing.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-keep-investing.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>坚持理财，一年后的惊喜 今天刷支付宝基金评论区，看到有人晒收益，数字还挺亮眼。我心想：我也来看看自己的投资成果吧。 翻开账户的那一刻，心里有点小激动——毕竟从去年开始，我正式尝试理财，到今天，刚好整整满一年。 看到总收益有 5000+ 。 这已经是相当令我满意的成绩了，因为一直以来，我的收入基本就是工资，从来没有其他收入来源。 我的理财起点：一个偶然的博客文章 说实话，我的理财之路开始得挺晚的。 </description>
+    </item>
+    <item>
+      <title>2026-10-21-mend-clothes</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-mend-clothes.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-mend-clothes.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>给脱线的衣袖进行缝补 images/2026 10 22 07 16 30.png 标记的地方脱线了，我用线缝制后不脱线了</description>
+    </item>
+    <item>
+      <title>2026-10-21-product-recommendations</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-10-21-product-recommendations.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-10-21-product-recommendations.html</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>注意有时效性的哦 洞洞板。可以把平面的东西竖着放 适合品类很多的东西，一般用不到 x 宜家小车 有用经验 https://t.me/s/howlab?before=102 新农奶粉 因为每天早上都自己冲奶粉喝，所以做过所有奶制品牌的攻略。只推荐一款品牌：新农，新疆本地的品牌。新农真的是我喝过奶味最浓的纯牛奶了！配料表只有生牛乳，加热后放一会儿就会有奶皮子。 而且新农乳业（人家居然是上市公司）是新疆</description>
+    </item>
+    <item>
+      <title>Reddit 成长精华 30 篇</title>
+      <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/README.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/README.html</guid>
+      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <description>Reddit 成长精华 30 篇 从 9 个 Reddit 成长类板块的高赞帖中提炼改编的 30 篇中文长文（每篇 1000 1500 字）。均为原创改写，附原帖链接溯源。 目录 板块 文件 篇数 主题 r/selfimprovement 自我提升 r selfimprovement 自我提升.md 5 戒AI依赖、晨间无手机、允许做得糟、学生活技能、习惯追踪 r/getdisciplined 自</description>
+    </item>
+    <item>
+      <title>r/Mindfulness 精华：正念是能上手的动作，不是玄学</title>
+      <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Mindfulness-%E6%AD%A3%E5%BF%B5.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Mindfulness-%E6%AD%A3%E5%BF%B5.html</guid>
+      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <description>r/Mindfulness 精华：正念是能上手的动作，不是玄学 从 r/Mindfulness 高赞帖中提炼的3篇成长文章，附原帖链接溯源。 1. 反刍停不下来时，用倒数 5 4 3 2 1 把大脑拽出来 来源： To anyone who successfully overcame rumination, how did you do it? https://www.reddit.com/r/M</description>
+    </item>
+    <item>
+      <title>r/Stoicism 精华：斯多葛不是憋着，是把力气用对地方</title>
+      <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Stoicism-%E6%96%AF%E5%A4%9A%E8%91%9B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Stoicism-%E6%96%AF%E5%A4%9A%E8%91%9B.html</guid>
+      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <description>r/Stoicism 精华：斯多葛不是憋着，是把力气用对地方 从 r/Stoicism 高赞帖中提炼的3篇成长文章，附原帖链接溯源。 1. 控制二分法：最难的不是"知道"，是每天真的把事情分清楚 来源： Grappling with the Dichotomy of Control: My greatest challenge in Stoicism https://www.reddit.com/</description>
+    </item>
+    <item>
+      <title>r/getdisciplined 精华：不靠状态靠系统的4堂纪律课</title>
+      <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-getdisciplined-%E8%87%AA%E5%BE%8B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-getdisciplined-%E8%87%AA%E5%BE%8B.html</guid>
+      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <description>r/getdisciplined 精华：不靠状态靠系统的4堂纪律课 从 r/getdisciplined 高赞帖中提炼的4篇成长文章，附原帖链接溯源。 1. 非零日法则：一天可以过得很烂，但不能是零 来源： I just don't care about myself Advice （u/ryans01 的经典回复） https://www.reddit.com/r/getdisciplined/</description>
+    </item>
+    <item>
+      <title>r/selfimprovement 精华：把生活一点点撬起来的5个抓手</title>
+      <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-selfimprovement-%E8%87%AA%E6%88%91%E6%8F%90%E5%8D%87.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-selfimprovement-%E8%87%AA%E6%88%91%E6%8F%90%E5%8D%87.html</guid>
+      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <description>r/selfimprovement 精华：把生活一点点撬起来的5个抓手 从 r/selfimprovement 高赞帖中提炼的5篇成长文章，附原帖链接溯源。 1. 把思考权拿回来：删掉AI之后我才发现自己有多依赖它 来源： Just deleted chatgpt. Goodbye to false sense of security and achievement https://www.red</description>
+    </item>
+    <item>
+      <title>r/socialskills 精华：社交里最有用的那几条真话</title>
+      <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-socialskills-%E7%A4%BE%E4%BA%A4%E6%8A%80%E5%B7%A7.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-socialskills-%E7%A4%BE%E4%BA%A4%E6%8A%80%E5%B7%A7.html</guid>
+      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <description>r/socialskills 精华：社交里最有用的那几条真话 从 r/socialskills 高赞帖中提炼的4篇成长文章，附原帖链接溯源。 1. 想见你的人总会腾出时间：关系的成败，在第一次见面就定了 来源： If a person really wants to see you, they will make the time. https://www.reddit.com/r/socials</description>
+    </item>
+    <item>
+      <title>QUESTIONS</title>
+      <link>https://hanyudeye.github.io/wo/computer/windows.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/windows.html</guid>
+      <pubDate>Sun, 18 Oct 2026 23:28:33 GMT</pubDate>
+      <description>QUESTIONS windows 终端如何创建符号链接 在 Windows 终端（cmd）中，使用 mklink 命令创建符号链接： cmd mklink /D /H /J &lt;链接名 &lt;目标路径 不加参数：创建 文件符号链接 。 /D ：创建 目录符号链接 。 /H ：创建硬链接（非符号链接）。 /J ：创建目录联接（junction）。 示例： cmd mklink link.txt C:\p</description>
+    </item>
+    <item>
+      <title>MindPaw 机器狗·通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/MindPaw%E6%9C%BA%E5%99%A8%E7%8B%97%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/MindPaw%E6%9C%BA%E5%99%A8%E7%8B%97%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Sat, 10 Oct 2026 07:28:03 GMT</pubDate>
+      <description>MindPaw 机器狗·通俗读本 一台约 50 元、能听会走有情绪、还能聊 AI 的桌面四足机器狗 改编自开源仓库 ace trump tech/MindPaw （v2.0），给零基础初学者看 来源仓库：https://github.com/ace trump tech/MindPaw 许可证：代码 MIT，硬件/3D 模型 CC BY NC 4.0，文档 CC BY 4.0 一句话认识它 Min</description>
+    </item>
+    <item>
+      <title>github</title>
+      <link>https://hanyudeye.github.io/wo/computer/github.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/github.html</guid>
+      <pubDate>Fri, 09 Oct 2026 03:03:53 GMT</pubDate>
+      <description>github 下载资源快速镜像 https://ghproxy.com/https://github.com/user/repo/archive/refs/heads/main.zip https://ghfast.top/https://github.com/... https://gh proxy.com/https://github.com/... https://ghproxy.net/h</description>
+    </item>
+    <item>
+      <title>学习与思维科学 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%80%9D%E7%BB%B4%E7%A7%91%E5%AD%A6%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%80%9D%E7%BB%B4%E7%A7%91%E5%AD%A6%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Mon, 05 Oct 2026 11:36:48 GMT</pubDate>
+      <description>学习与思维科学 · 通俗读本 依据认知神经科学、学习科学的最新研究，以及 2025–2026 年脑科学与 AI 的前沿进展写成。 回答三件事： 人类的大脑是怎么学习的？记忆是怎么存取和遗忘的？“思考”到底是什么？ 然后追问： AI 是怎么学会这么多东西的？它和大脑到底像不像？ 最后落地成你能直接照做的「学习与思维实施方案」。 宗旨： 学习不是天赋，是懂点底层科学之后的技术活。 序：一本关于「学会学</description>
+    </item>
+    <item>
+      <title>amix/vimrc 使用手册</title>
+      <link>https://hanyudeye.github.io/wo/computer/amix-vimrc%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/amix-vimrc%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.html</guid>
+      <pubDate>Mon, 05 Oct 2026 11:29:27 GMT</pubDate>
+      <description>amix/vimrc 使用手册 仓库 ~/.vim runtime amix/vimrc fork ,vim 入口 ~/.vimrc 。 你的个人配置 只写在 ~/.vim runtime/my configs.vim 70 行,目前只设了剪贴板和 kj 退插入 。 改主配置会被 git pull 覆盖。 leader 键 = , basic.vim:46 ,下面所有 ,xx 都先按 , 。 零、</description>
+    </item>
+    <item>
+      <title>影响力 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%BD%B1%E5%93%8D%E5%8A%9B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%BD%B1%E5%93%8D%E5%8A%9B.html</guid>
+      <pubDate>Fri, 02 Oct 2026 00:18:30 GMT</pubDate>
+      <description>影响力 · 通俗读本 《影响力》（Influence），罗伯特·B·西奥迪尼（Robert B. Cialdini）著。 一句话： 说服不是修辞技巧问题，是"人怎么省脑子"的问题。 适读人群：做销售、谈判、运营、增长的人；以及觉得自己"不容易被忽悠"的人。 序：这本书到底在讲什么 西奥迪尼的出身很有意思：先是二手车 salesman（培训别人卖车），后来给 FBI 训练人质谈判人员 ，最后转去研究</description>
+    </item>
+    <item>
+      <title>空气炸锅圣经 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E5%9C%A3%E7%BB%8F%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E5%9C%A3%E7%BB%8F%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Fri, 02 Oct 2026 00:18:30 GMT</pubDate>
+      <description>空气炸锅圣经 · 通俗读本 《Air Fryer Cookbook — The All IN ONE 2022 Air Fryer Bible: 1000 Recipes For Fast And Easy Air Fried Healthy Meals》，Sage Cooke 著，2022 年自出版，1125 页。 一句话： 空气炸锅的价值不在"少放油"，而在"让一个人愿意天天做饭"。降低门槛比</description>
+    </item>
+    <item>
+      <title>2026-9-28-defrose-the-bridge</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-9-28-defrose-the-bridge.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-9-28-defrose-the-bridge.html</guid>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+      <description>我是断电后用热水慢慢化冰，弄了3个小时。 下面是 AI文章 老冰箱冷冻室抽屉厚冰 断电快速除霜 适用于直冷冰箱、抽屉式冷冻室，冰层 1cm，抽屉拉不动的情况。 准备（2分钟） 断电 ：直接拔插头，比拧旋钮快 转移食物 ：用大塑料袋+毛巾/被子包好，包好放阴凉处1小时不会坏，夏天塞几个冻矿泉水瓶一起包 拆抽屉+接水 ：能抽出的抽屉全抽出，底下铺大毛巾+盆/烤盘接水，地上再铺一块 快速除霜（15 20</description>
+    </item>
+    <item>
+      <title>fzf 教程</title>
+      <link>https://hanyudeye.github.io/wo/computer/fzf.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/fzf.html</guid>
+      <pubDate>Mon, 21 Sep 2026 21:23:26 GMT</pubDate>
+      <description>fzf 教程 fzf（fuzzy finder，模糊查找器）是一个交互式命令行工具：读取输入流，让你用键盘模糊过滤、选中一行，选中的内容输出到 stdout，供其他命令继续使用。 检查是否安装： bash fzf version 0.67.0 debian 本文基于本机 Debian 包 0.67.0。 基本用法 bash fzf 浏览当前目录及子目录的所有文件（交互式选择） echo aaa b</description>
+    </item>
+    <item>
+      <title>===================== 代理管理 =====================</title>
+      <link>https://hanyudeye.github.io/wo/computer/proxy.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/proxy.html</guid>
+      <pubDate>Mon, 21 Sep 2026 21:23:26 GMT</pubDate>
+      <description>给我在zshrc配置一个可以任意切换代理的函数，默认使用代理 zsh ===================== 代理管理 ===================== 默认代理地址（改成你自己的） PROXY DEFAULT="http://127.0.0.1:10808" 预设代理，键名可任意，用法：proxy clash typeset gA PROXY PRESETS= clash "htt</description>
+    </item>
+    <item>
+      <title>Vim 复制到系统剪贴板</title>
+      <link>https://hanyudeye.github.io/wo/computer/vim-clipboard.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/vim-clipboard.html</guid>
+      <pubDate>Mon, 21 Sep 2026 21:23:26 GMT</pubDate>
+      <description>Vim 复制到系统剪贴板 让 Vim 与系统剪贴板（浏览器、终端、其他编辑器）互通。 前置检查 Vim 必须支持剪贴板（ +clipboard ）： bash vim version grep clipboard +clipboard 表示支持 clipboard 表示不支持（需换带剪贴板的版本或桥接） Ubuntu/Debian 默认的 vim.basic / vim.tiny 通常是 clip</description>
+    </item>
+    <item>
+      <title>情商精要 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E6%83%85%E5%95%86%E7%B2%BE%E8%A6%81%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%83%85%E5%95%86%E7%B2%BE%E8%A6%81%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Sat, 19 Sep 2026 09:25:54 GMT</pubDate>
+      <description>情商精要 · 通俗读本 把"高情商"从人情世故里捞出来，讲成可以练习的大白话。 这本书不教你怎么"会来事"，只回答一个问题： 怎么让关系里的每个人——包括你自己——都舒服，而且持续舒服 。 适读人群：任何一个觉得"一句话没说对就搞砸一件事"的人。包括我自己。 序：高情商不是"会说话" 很多人一提情商，想到的是场面话、圆滑、八面玲珑。不是的。 高情商的高手，经常一句话也不说。 他只是让对面那个人觉得</description>
+    </item>
+    <item>
+      <title>计算机必看书单</title>
+      <link>https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%BF%85%E7%9C%8B%E4%B9%A6%E5%8D%95.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%BF%85%E7%9C%8B%E4%B9%A6%E5%8D%95.html</guid>
+      <pubDate>Fri, 18 Sep 2026 22:05:33 GMT</pubDate>
+      <description>计算机必看书单 按「打基础 → 深入 → 进阶」的顺序阅读，先精读打基础部分即可受益终身。 打基础（结构地基） 《计算机科学概论》 （Brookshear）— 零基础入门，建立全局图景，读后再去学语言/框架事半功倍 《编码：隐匿在计算机软硬件背后的语言》 （Petzold）— 从灯泡到 CPU，讲清计算机到底怎么工作，轻松又有深度 《计算机组成与设计：硬件/软件接口》 （Patterson &amp; H</description>
+    </item>
+    <item>
+      <title>计算机科学精要 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Fri, 18 Sep 2026 22:05:33 GMT</pubDate>
+      <description>计算机科学精要 · 通俗读本 依据 Brookshear《计算机科学概论》核心知识重写：把教材压缩成大白话，把抽象概念讲成故事。 每个知识点只讲「是什么、为什么、怎么用」，删掉公式堆砌与重复论证，保留最重要的东西。 序：计算机科学到底研究什么？ 很多人以为计算机科学就是「学编程」。其实编程只是「使用语言」——计算机科学真正研究的是两个更基本的问题： 1. 如何表示信息？ （数据存储） 2. 如何加</description>
+    </item>
+    <item>
+      <title>tmux（Oh my tmux!）配置笔记</title>
+      <link>https://hanyudeye.github.io/wo/computer/tmux.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/tmux.html</guid>
+      <pubDate>Wed, 16 Sep 2026 02:45:04 GMT</pubDate>
+      <description>tmux（Oh my tmux ）配置笔记 基于 gpakosz/Oh my tmux （ ~/.tmux ），自定义一律改 .tmux.conf.local ，不改主配置文件。 按 &lt;prefix e （ C a e 或 C b e ）打开本地配置文件。 已开启的实用配置 tmux clipboard 复制模式下选中内容同时复制到系统剪贴板（Linux 需 xsel/xclip/wl copy）</description>
+    </item>
+    <item>
+      <title>2026-9-10-do-housework</title>
+      <link>https://hanyudeye.github.io/wo/do/2026-9-10-do-housework.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-9-10-do-housework.html</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+      <description>用纸擦玻璃能擦干净但费劲，有没有更好的办法 有，别再用纸硬擦。最省力的是： 湿擦溶解污渍 + 玻璃刮一次刮净 + 干布收边 。 工具： 喷壶、超细纤维布/海绵、玻璃刮水器（橡胶刮）、一块鱼鳞布或干超细纤维布。 清洁液： 温水 500ml + 洗洁精 2~3 滴，可再加白醋 50ml；油污重就加一点酒精，干得快。 步骤： 1. 先掸掉浮灰。 2. 喷清洁液，用湿布或海绵打圈擦一遍，让污渍溶解。 3.</description>
+    </item>
+    <item>
+      <title>独自旅行</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%8B%AC%E8%87%AA%E6%97%85%E8%A1%8C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%8B%AC%E8%87%AA%E6%97%85%E8%A1%8C.html</guid>
+      <pubDate>Mon, 07 Sep 2026 09:30:05 GMT</pubDate>
+      <description>有些事情不要等，想去就去，尽快考察。 韩国，门槛最低 欧洲，西班牙 3年大赦，苦3年，或旅游签，facebook 找雇主 澳大利亚 要语言+技能 苦学习，雅思学 Academic 面签国： 波黑，塞尔维亚，泰国</description>
+    </item>
+    <item>
+      <title>一、如果我是你，我不会先去澳洲读书</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E7%90%86%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AD%A6%E4%B9%A0.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E7%90%86%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AD%A6%E4%B9%A0.html</guid>
+      <pubDate>Sat, 22 Aug 2026 09:31:15 GMT</pubDate>
+      <description>办理澳大利亚学校学习 我40岁可以半个澳大利亚学校学习吗，学习了在那边工作，给我最优指导和行动路线 可以。你说的应该是 “半工半读”：去澳大利亚读书，同时合法兼职，毕业后找工作并争取长期留下 。 但如果你的目标是 “以后在澳大利亚工作、长期定居” ，我先给你一个很重要的结论： 40岁再走“留学 → 485毕业工签 → 工作 → PR”这条传统路线，已经不是优选。 不是因为40岁不能留学，而是因为你</description>
+    </item>
+    <item>
+      <title>工作问题</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98.html</guid>
+      <pubDate>Fri, 21 Aug 2026 08:32:17 GMT</pubDate>
+      <description>这是一个很好的问题。一个地方“好不好找工作”，表面看是岗位数量问题，但背后实际上是 劳动力市场结构 的问题。 简单说： 工作机会 = 企业创造岗位的速度 × 对人才的需求强度 ÷ 可竞争的人才数量 但实际还有很多因素。 1. 最大因素：产业结构（有没有赚钱的企业） 一个地方如果有大量高价值产业，就会产生更多工作。 例如： 美国硅谷 为什么程序员好找工作？ 因为那里集中： AI 公司 软件公司 半导</description>
+    </item>
+    <item>
+      <title>东南亚</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%9C%E5%8D%97%E4%BA%9A.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%9C%E5%8D%97%E4%BA%9A.html</guid>
+      <pubDate>Fri, 07 Aug 2026 03:18:52 GMT</pubDate>
+      <description>新加坡 马六甲 红屋广场 官邸 钟楼</description>
+    </item>
+    <item>
+      <title>日本旅游</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%A5%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%A5%E6%9C%AC.html</guid>
+      <pubDate>Fri, 07 Aug 2026 03:18:52 GMT</pubDate>
+      <description>请6天假期，玩6天，2天在路上 签证 不能个人送签，需通过指定旅行社代办 单次旅游签证： 签证费约 200 + 代办费 100~400 = 总计 300~600 元 三年/五年多次签：费用更高，需在职/资产证明 存款证明建议：单次 5~10 万，多次 20 万+ 出签时间：约 5~10 个工作日 预算（单人） 项目 经济 中等 签证 300~600 300~600 机票（淡季） 1500~2500</description>
+    </item>
+    <item>
+      <title>美加澳新签证</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%BE%8E%E5%8A%A0%E6%BE%B3%E6%96%B0%E7%AD%BE%E8%AF%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%BE%8E%E5%8A%A0%E6%BE%B3%E6%96%B0%E7%AD%BE%E8%AF%81.html</guid>
+      <pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate>
+      <description>工作签证 如果你的目标明确是： 以后工作 + 长期定居 + 改善收入和生活环境 那么判断标准就不是“旅游签哪个好办”，而是： 1. 有没有合法工作路径 2. 有没有技术移民/永居通道 3. 对外国人的就业市场是否友好 4. 你的背景是否容易匹配 重新排序： 第一梯队：澳大利亚 🇦🇺 我认为最符合你的目标。 原因： 1. 有明确的技术移民体系 澳大利亚有专门的 Skilled Migration（技</description>
+    </item>
+    <item>
+      <title>上海旅游</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%8A%E6%B5%B7%E6%97%85%E6%B8%B8.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%8A%E6%B5%B7%E6%97%85%E6%B8%B8.html</guid>
+      <pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate>
+      <description>一、江阴去上海最方便的方式 首选：高铁（最快捷、最省心） 直达高铁（江阴站 → 上海虹桥） 时长：约 1小时5分钟~1小时15分钟 票价：二等座 63~73元 班次：每日多班，首班 D5559 06:18发车，07:31抵达 ，末班约 20:30 发车 优势： 直接从江阴站出发，无需转车 ，准点率高，不受堵车影响 备选（江阴 → 无锡东/无锡 → 上海） 江阴市区打车/公交至 无锡东站 （约30分</description>
+    </item>
+    <item>
+      <title>南京旅游</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8D%97%E4%BA%AC%E6%97%85%E6%B8%B8.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8D%97%E4%BA%AC%E6%97%85%E6%B8%B8.html</guid>
+      <pubDate>Thu, 12 Feb 2026 00:00:00 GMT</pubDate>
+      <description>这里为你精选南京 最值得玩的核心景点 ，并规划了高效不绕路的 3天经典游览顺序 （附景点亮点、预约提示、游览时长），适合第一次来南京的游客；同时补充一日精华版，方便时间紧张的行程。 必玩景点清单&amp;亮点 景点 核心亮点 门票/预约 建议时长 : : : : 钟山风景区（中山陵+明孝陵+美龄宫+音乐台） 南京地标，民国与明清皇家陵墓精华，秋石象路绝美 中山陵免费预约；明孝陵70元，美龄宫30元，套票更</description>
+    </item>
+    <item>
+      <title>旅游消费问题</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%85%E6%B8%B8%E6%B6%88%E8%B4%B9%E9%97%AE%E9%A2%98.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%85%E6%B8%B8%E6%B6%88%E8%B4%B9%E9%97%AE%E9%A2%98.html</guid>
+      <pubDate>Mon, 19 Jan 2026 00:00:00 GMT</pubDate>
+      <description>一、出国旅游的 4 种主要消费方式（优先级） ✅ 1️⃣ 信用卡（主力） 最重要，没有之一 推荐用途 酒店 机票 大商场 餐厅 租车 推荐卡组织 Visa / MasterCard （覆盖率最高） 日本可加 JCB 美国不太推荐银联单刷 注意 出国前 打电话或 App 开通境外交易 设置 刷卡限额 关闭 DCC（让它走本币结算） 👉 80% 的钱靠信用卡 ✅ 2️⃣ 本地现金（少量） 必须有，但别</description>
+    </item>
+    <item>
+      <title>免签国家</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%85%8D%E7%AD%BE%E5%9B%BD%E5%AE%B6%EF%BC%8C%E7%AD%BE%E8%AF%81.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%85%8D%E7%AD%BE%E5%9B%BD%E5%AE%B6%EF%BC%8C%E7%AD%BE%E8%AF%81.html</guid>
+      <pubDate>Tue, 25 Nov 2025 00:00:00 GMT</pubDate>
+      <description>免签国家 塞尔维亚 波黑 土耳其 签证 越南签证，国人最便捷是 办 另纸签</description>
+    </item>
+    <item>
+      <title>移民,定居，换生活环境，环球旅行</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%A7%BB%E6%B0%91%2C%E5%AE%9A%E5%B1%85%EF%BC%8C%E6%8D%A2%E7%94%9F%E6%B4%BB%E7%8E%AF%E5%A2%83%EF%BC%8C%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%A7%BB%E6%B0%91%2C%E5%AE%9A%E5%B1%85%EF%BC%8C%E6%8D%A2%E7%94%9F%E6%B4%BB%E7%8E%AF%E5%A2%83%EF%BC%8C%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C.html</guid>
+      <pubDate>Mon, 04 Aug 2025 00:00:00 GMT</pubDate>
+      <description>你可以到葡萄牙、爱莎之类的地方读个五年书都可以申请永居，成本低得很； 你可以到马耳他租个房，住个五年也能永居； 你到匈牙利读个两年书，再工作个三年也能永居； 你去阿根廷读个两年书还能入籍。。。 首先，语言关必须要过，雅思pte必须过。 再找一个蓝领技校学学技能，比如电焊，厨师等，在国内找个想换工作工作一年即可，然后做职业评估，再自己在seek网站上找雇主，投递个人简历，如果有雇主愿意担保你，那你就</description>
+    </item>
+    <item>
+      <title>定时任务，计划，todo，待办任务</title>
+      <link>https://hanyudeye.github.io/wo/scripts/script/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%EF%BC%8C%E8%AE%A1%E5%88%92%EF%BC%8Ctodo%EF%BC%8C%E5%BE%85%E5%8A%9E%E4%BB%BB%E5%8A%A1.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/scripts/script/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%EF%BC%8C%E8%AE%A1%E5%88%92%EF%BC%8Ctodo%EF%BC%8C%E5%BE%85%E5%8A%9E%E4%BB%BB%E5%8A%A1.html</guid>
+      <pubDate>Sat, 12 Jul 2025 00:00:00 GMT</pubDate>
+      <description>在 Linux 下如果希望某个任务定时地执行，一般是使用cron服务器，将任务添加到cron任务列表中。 启动，关闭，重启cron 需超级用户权限 sh /etc/init.d/cron start /etc/init.d/cron stop /etc/init.d/cron restart 注:archlinux下为/etc/rc.d/crond start stop restart 查看用户设</description>
+    </item>
+    <item>
+      <title>办澳大利亚或新西兰的工作签证，要哪些条件</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%88%96%E6%96%B0%E8%A5%BF%E5%85%B0%E7%9A%84%E5%B7%A5%E4%BD%9C%E7%AD%BE%E8%AF%81%EF%BC%8C%E8%A6%81%E5%93%AA%E4%BA%9B%E6%9D%A1%E4%BB%B6.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%88%96%E6%96%B0%E8%A5%BF%E5%85%B0%E7%9A%84%E5%B7%A5%E4%BD%9C%E7%AD%BE%E8%AF%81%EF%BC%8C%E8%A6%81%E5%93%AA%E4%BA%9B%E6%9D%A1%E4%BB%B6.html</guid>
+      <pubDate>Mon, 07 Jul 2025 00:00:00 GMT</pubDate>
+      <description>去澳，日旅游，以色列 澳大利亚工作签证 澳大利亚的工作签证种类较多，常见的有以下几种： 1. 临时技能短缺签证（Subclass 482 Temporary Skill Shortage Visa） 条件 ： 获得澳大利亚雇主的担保。 职业在短期（STSOL）或中长期（MLTSSL）职业清单上。 满足英语语言要求（如雅思总分5.0或同等水平）。 具备相关职业技能和经验。 满足健康和无犯罪记录要求。</description>
+    </item>
+    <item>
+      <title>办银行卡，中银，汇丰，香港，入关</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E9%93%B6%E8%A1%8C%E5%8D%A1%EF%BC%8C%E4%B8%AD%E9%93%B6%EF%BC%8C%E6%B1%87%E4%B8%B0%EF%BC%8C%E9%A6%99%E6%B8%AF%EF%BC%8C%E5%85%A5%E5%85%B3.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E9%93%B6%E8%A1%8C%E5%8D%A1%EF%BC%8C%E4%B8%AD%E9%93%B6%EF%BC%8C%E6%B1%87%E4%B8%B0%EF%BC%8C%E9%A6%99%E6%B8%AF%EF%BC%8C%E5%85%A5%E5%85%B3.html</guid>
+      <pubDate>Wed, 02 Jul 2025 00:00:00 GMT</pubDate>
+      <description>入境准备 1. 身份证 坐高铁 2. 港澳通行证 进入香港验证 3. 过关小纸条（过境海关给的小纸条） 4. 提前开通手机国际漫游 “境外上网”选香港 5. 买八达通卡或支付宝支付 6. 带好换洗衣物，充电宝，充电器等 网上预约 中银：微信公众号号可以搜索： 中银香港微服务 ：预约分行，到期排队取号；或者 app 线上办理，通过后卡会邮寄到内地。 汇丰：直接去银行门口排队取号 办理理由：保险或投资</description>
+    </item>
+  </channel>
+</rss>

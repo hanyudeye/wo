@@ -36,6 +36,7 @@ books/       读书笔记
 ## 操作要点
 
 - **没有**构建/测试/lint 系统 — 纯文档仓库，直接提交即可
+- **RSS 订阅**：`feed.xml` 是静态 RSS 2.0（订阅地址 `https://hanyudeye.github.io/wo/feed.xml`），收集仓库内所有 `.md` 笔记；新增或改动笔记后运行 `python3 scripts/python/gen_rss.py` 重新生成并一并提交。pubDate 取自 `date` front matter → 文件名日期 → git 提交时间；排除 `AGENTS.md`、`README.md`、`note.md`、`todo.md`、`电视剧.md` 及隐藏目录
 - 添加新文件时，放入对应分类目录；拿不准就放在最相关的目录下
 - Git: `main` 分支，origin 是 `git@github.com:hanyudeye/wo.git`
 - Python 脚本在 `技术/编码术/python/` 和 `技术/编码术/script/` 下，有独立的 `.gitignore`

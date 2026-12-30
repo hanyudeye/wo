@@ -1,7 +1,8 @@
 # theme: jekyll-theme-minimal
 theme: jekyll-theme-nixer
 title:  何以解忧|我是蠢货|我的知识库
-# description: 个人知识库 / second brain
+description: 个人知识库 / second brain
+url: https://hanyudeye.github.io
 lang: zh-CN
 baseurl: /wo
 
