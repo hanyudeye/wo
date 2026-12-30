@@ -1,8 +1,7 @@
 ---
 layout: default
-title: 解忧杂货店 | 我的知识库
+title: 蠢货手记
 ---
-
 
 我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。
 
@@ -94,3 +93,7 @@ title: 解忧杂货店 | 我的知识库
 
 - [好用软件]({{ site.baseurl }}/computer/2026-10-22-good-soft.html)
 - [安全使用电脑]({{ site.baseurl }}/computer/2026-10-26-use-the-computer-safely.html)
+
+## 订阅
+
+- [RSS 订阅]({{ site.baseurl }}/feed.xml)

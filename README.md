@@ -1,12 +1,24 @@
-# wo — 个人知识库 / Second Brain
+# 蠢货手记
 
-个人知识库,收录计算机技术、生活技能、创业思考与读书笔记。
+写给自己的笔记：怎么活、怎么学、怎么做事。收录生活、成长、代码技术与营销学习。
 
 ## 在线访问
 
 <https://hanyudeye.github.io/wo/>
 
 基于 GitHub Pages + Jekyll(minimal 主题)自动发布,推送到 `main` 分支即更新。
+
+## RSS 订阅
+
+订阅地址:<https://hanyudeye.github.io/wo/feed.xml>(可直接加入 elfeed 等阅读器)。
+
+`feed.xml` 是静态 RSS 2.0 文件,由仓库内所有 `.md` 笔记生成(无需 Jekyll 插件)。新增或修改笔记后,在仓库根目录重新生成并提交即可:
+
+```bash
+python3 scripts/python/gen_rss.py
+```
+
+脚本会按 `date` front matter、文件名日期、git 提交时间推断 `pubDate`,按时间倒序输出;排除 `AGENTS.md`、`README.md`、`note.md`、`todo.md`、`电视剧.md` 及隐藏目录。
 
 ## 内容结构
 

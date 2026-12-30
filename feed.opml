@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>我的订阅</title>
+    <dateCreated>Wed, 30 Dec 2026 02:12:16 +0000</dateCreated>
+  </head>
+  <body>
+    <outline text="我的知识库" title="我的知识库" type="rss" xmlUrl="https://hanyudeye.github.io/wo/feed.xml" htmlUrl="https://hanyudeye.github.io/wo/" />
+  </body>
+</opml>
