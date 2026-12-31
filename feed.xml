@@ -5,8 +5,22 @@
     <link>https://hanyudeye.github.io/wo/</link>
     <description>写给自己的笔记：怎么活、怎么学、怎么做事。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:38:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:11:05 GMT</lastBuildDate>
     <atom:link href="https://hanyudeye.github.io/wo/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>网络测速与排查笔记</title>
+      <link>https://hanyudeye.github.io/wo/computer/%E7%BD%91%E7%BB%9C%E6%B5%8B%E9%80%9F%E4%B8%8E%E6%8E%92%E6%9F%A5.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/%E7%BD%91%E7%BB%9C%E6%B5%8B%E9%80%9F%E4%B8%8E%E6%8E%92%E6%9F%A5.html</guid>
+      <pubDate>Thu, 31 Dec 2026 03:11:05 GMT</pubDate>
+      <description>网络测速与排查笔记 目标：判断“某个 IP/域名在当前网络下能不能连、慢在哪一段”。 1. 先确认出口与目标 bash curl s ipinfo.io/json 先看自己出口（运营商/地区/ASN），同一目标在不同线路结果可能完全不同。 单点测试只能代表当前网络，不代表“全国/全网”。 2. ICMP：测可达性、丢包、时延（ping） bash ping c 5 W 2 64.112.42.6 </description>
+    </item>
+    <item>
+      <title>蠢货手记</title>
+      <link>https://hanyudeye.github.io/wo/index.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
+      <pubDate>Wed, 30 Dec 2026 07:40:12 GMT</pubDate>
+      <description>我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。 做空闲的异类（蠢货），不要做焦虑的蠢货，起码不会累着。 蠢货行为规范： 剥指甲 偷懒睡觉 变换坐姿 就是不看视频 好好生活 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。 人生自疗书 心灵烦恼 {{ site.baseurl }}/growup/inhead.html 创业烦恼 {{ site.baseurl }}/gro</description>
+    </item>
     <item>
       <title>《沉思录》：可用来成长的句子</title>
       <link>https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</link>
@@ -97,13 +111,6 @@
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/xv6-book-%E7%B2%BE%E8%A6%81.html</guid>
       <pubDate>Wed, 30 Dec 2026 05:04:17 GMT</pubDate>
       <description>xv6 Book（精要） 原书：xv6: a simple, Unix like teaching operating system（MIT 6.S081 配套）。主题：用一个可读的小内核讲清 OS 机制。 xv6 是什么 RISC V 上的类 Unix 教学内核，代码量小，可完整读完。 用户态：简单 shell/工具；内核态：进程、内存、文件系统、驱动。 内容地图 OS interfaces ：</description>
-    </item>
-    <item>
-      <title>好好生活</title>
-      <link>https://hanyudeye.github.io/wo/index.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
-      <pubDate>Wed, 30 Dec 2026 01:39:34 GMT</pubDate>
-      <description>我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。 做空闲的异类（蠢货），不要做焦虑的蠢货，起码不会累着。 蠢货行为规范： 剥指甲 偷懒睡觉 变换坐姿 就是不看视频 好好生活 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。 人生自疗书 心灵烦恼 {{ site.baseurl }}/growup/inhead.html 创业烦恼 {{ site.baseurl }}/gro</description>
     </item>
     <item>
       <title>elfeed1.org 前100个博主主业/副业统计</title>
