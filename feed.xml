@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>蠢货手记</title>
+    <title>岁月往事</title>
     <link>https://hanyudeye.github.io/wo/</link>
     <description>写给自己的笔记：怎么活、怎么学、怎么做事。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:38:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:34:06 GMT</lastBuildDate>
     <atom:link href="https://hanyudeye.github.io/wo/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>岁月往事</title>
+      <link>https://hanyudeye.github.io/wo/index.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
+      <pubDate>Wed, 30 Dec 2026 07:40:12 GMT</pubDate>
+      <description>我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。 做空闲的异类（蠢货），不要做焦虑的蠢货，起码不会累着。 蠢货行为规范： 剥指甲 偷懒睡觉 变换坐姿 就是不看视频 好好生活 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。 人生自疗书 心灵烦恼 {{ site.baseurl }}/growup/inhead.html 创业烦恼 {{ site.baseurl }}/gro</description>
+    </item>
     <item>
       <title>《沉思录》：可用来成长的句子</title>
       <link>https://hanyudeye.github.io/wo/books/%E6%B2%89%E6%80%9D%E5%BD%95-%E9%A9%AC%E5%8F%AF%E5%A5%A5%E5%8B%92%E7%95%99.html</link>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/xv6-book-%E7%B2%BE%E8%A6%81.html</guid>
       <pubDate>Wed, 30 Dec 2026 05:04:17 GMT</pubDate>
       <description>xv6 Book（精要） 原书：xv6: a simple, Unix like teaching operating system（MIT 6.S081 配套）。主题：用一个可读的小内核讲清 OS 机制。 xv6 是什么 RISC V 上的类 Unix 教学内核，代码量小，可完整读完。 用户态：简单 shell/工具；内核态：进程、内存、文件系统、驱动。 内容地图 OS interfaces ：</description>
-    </item>
-    <item>
-      <title>好好生活</title>
-      <link>https://hanyudeye.github.io/wo/index.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/index.html</guid>
-      <pubDate>Wed, 30 Dec 2026 01:39:34 GMT</pubDate>
-      <description>我不是异类，看看《生命不能承受的轻》，很多人都像我一样，彷徨，不要焦虑。 做空闲的异类（蠢货），不要做焦虑的蠢货，起码不会累着。 蠢货行为规范： 剥指甲 偷懒睡觉 变换坐姿 就是不看视频 好好生活 人生要有秩序，行动秩序，心理秩序，没秩序会乱套。 人生自疗书 心灵烦恼 {{ site.baseurl }}/growup/inhead.html 创业烦恼 {{ site.baseurl }}/gro</description>
     </item>
     <item>
       <title>elfeed1.org 前100个博主主业/副业统计</title>
@@ -813,95 +813,179 @@
       <description>注意有时效性的哦 洞洞板。可以把平面的东西竖着放 适合品类很多的东西，一般用不到 x 宜家小车 有用经验 https://t.me/s/howlab?before=102 新农奶粉 因为每天早上都自己冲奶粉喝，所以做过所有奶制品牌的攻略。只推荐一款品牌：新农，新疆本地的品牌。新农真的是我喝过奶味最浓的纯牛奶了！配料表只有生牛乳，加热后放一会儿就会有奶皮子。 而且新农乳业（人家居然是上市公司）是新疆</description>
     </item>
     <item>
+      <title>MindPaw 机器狗·通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/MindPaw%E6%9C%BA%E5%99%A8%E7%8B%97%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/MindPaw%E6%9C%BA%E5%99%A8%E7%8B%97%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>MindPaw 机器狗·通俗读本 一台约 50 元、能听会走有情绪、还能聊 AI 的桌面四足机器狗 改编自开源仓库 ace trump tech/MindPaw （v2.0），给零基础初学者看 来源仓库：https://github.com/ace trump tech/MindPaw 许可证：代码 MIT，硬件/3D 模型 CC BY NC 4.0，文档 CC BY 4.0 一句话认识它 Min</description>
+    </item>
+    <item>
+      <title>学习与思维科学 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%80%9D%E7%BB%B4%E7%A7%91%E5%AD%A6%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%80%9D%E7%BB%B4%E7%A7%91%E5%AD%A6%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>学习与思维科学 · 通俗读本 依据认知神经科学、学习科学的最新研究，以及 2025–2026 年脑科学与 AI 的前沿进展写成。 回答三件事： 人类的大脑是怎么学习的？记忆是怎么存取和遗忘的？“思考”到底是什么？ 然后追问： AI 是怎么学会这么多东西的？它和大脑到底像不像？ 最后落地成你能直接照做的「学习与思维实施方案」。 宗旨： 学习不是天赋，是懂点底层科学之后的技术活。 序：一本关于「学会学</description>
+    </item>
+    <item>
+      <title>影响力 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E5%BD%B1%E5%93%8D%E5%8A%9B.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%BD%B1%E5%93%8D%E5%8A%9B.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>影响力 · 通俗读本 《影响力》（Influence），罗伯特·B·西奥迪尼（Robert B. Cialdini）著。 一句话： 说服不是修辞技巧问题，是"人怎么省脑子"的问题。 适读人群：做销售、谈判、运营、增长的人；以及觉得自己"不容易被忽悠"的人。 序：这本书到底在讲什么 西奥迪尼的出身很有意思：先是二手车 salesman（培训别人卖车），后来给 FBI 训练人质谈判人员 ，最后转去研究</description>
+    </item>
+    <item>
+      <title>情商精要 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E6%83%85%E5%95%86%E7%B2%BE%E8%A6%81%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%83%85%E5%95%86%E7%B2%BE%E8%A6%81%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>情商精要 · 通俗读本 把"高情商"从人情世故里捞出来，讲成可以练习的大白话。 这本书不教你怎么"会来事"，只回答一个问题： 怎么让关系里的每个人——包括你自己——都舒服，而且持续舒服 。 适读人群：任何一个觉得"一句话没说对就搞砸一件事"的人。包括我自己。 序：高情商不是"会说话" 很多人一提情商，想到的是场面话、圆滑、八面玲珑。不是的。 高情商的高手，经常一句话也不说。 他只是让对面那个人觉得</description>
+    </item>
+    <item>
+      <title>空气炸锅圣经 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E5%9C%A3%E7%BB%8F%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E5%9C%A3%E7%BB%8F%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>空气炸锅圣经 · 通俗读本 《Air Fryer Cookbook — The All IN ONE 2022 Air Fryer Bible: 1000 Recipes For Fast And Easy Air Fried Healthy Meals》，Sage Cooke 著，2022 年自出版，1125 页。 一句话： 空气炸锅的价值不在"少放油"，而在"让一个人愿意天天做饭"。降低门槛比</description>
+    </item>
+    <item>
+      <title>计算机必看书单</title>
+      <link>https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%BF%85%E7%9C%8B%E4%B9%A6%E5%8D%95.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%BF%85%E7%9C%8B%E4%B9%A6%E5%8D%95.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>计算机必看书单 按「打基础 → 深入 → 进阶」的顺序阅读，先精读打基础部分即可受益终身。 打基础（结构地基） 《计算机科学概论》 （Brookshear）— 零基础入门，建立全局图景，读后再去学语言/框架事半功倍 《编码：隐匿在计算机软硬件背后的语言》 （Petzold）— 从灯泡到 CPU，讲清计算机到底怎么工作，轻松又有深度 《计算机组成与设计：硬件/软件接口》 （Patterson &amp; H</description>
+    </item>
+    <item>
+      <title>计算机科学精要 · 通俗读本</title>
+      <link>https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>计算机科学精要 · 通俗读本 依据 Brookshear《计算机科学概论》核心知识重写：把教材压缩成大白话，把抽象概念讲成故事。 每个知识点只讲「是什么、为什么、怎么用」，删掉公式堆砌与重复论证，保留最重要的东西。 序：计算机科学到底研究什么？ 很多人以为计算机科学就是「学编程」。其实编程只是「使用语言」——计算机科学真正研究的是两个更基本的问题： 1. 如何表示信息？ （数据存储） 2. 如何加</description>
+    </item>
+    <item>
+      <title>amix/vimrc 使用手册</title>
+      <link>https://hanyudeye.github.io/wo/computer/amix-vimrc%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/amix-vimrc%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>amix/vimrc 使用手册 仓库 ~/.vim runtime amix/vimrc fork ,vim 入口 ~/.vimrc 。 你的个人配置 只写在 ~/.vim runtime/my configs.vim 70 行,目前只设了剪贴板和 kj 退插入 。 改主配置会被 git pull 覆盖。 leader 键 = , basic.vim:46 ,下面所有 ,xx 都先按 , 。 零、</description>
+    </item>
+    <item>
+      <title>fzf 教程</title>
+      <link>https://hanyudeye.github.io/wo/computer/fzf.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/fzf.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>fzf 教程 fzf（fuzzy finder，模糊查找器）是一个交互式命令行工具：读取输入流，让你用键盘模糊过滤、选中一行，选中的内容输出到 stdout，供其他命令继续使用。 检查是否安装： bash fzf version 0.67.0 debian 本文基于本机 Debian 包 0.67.0。 基本用法 bash fzf 浏览当前目录及子目录的所有文件（交互式选择） echo aaa b</description>
+    </item>
+    <item>
+      <title>github</title>
+      <link>https://hanyudeye.github.io/wo/computer/github.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/github.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>github 下载资源快速镜像 https://ghproxy.com/https://github.com/user/repo/archive/refs/heads/main.zip https://ghfast.top/https://github.com/... https://gh proxy.com/https://github.com/... https://ghproxy.net/h</description>
+    </item>
+    <item>
+      <title>===================== 代理管理 =====================</title>
+      <link>https://hanyudeye.github.io/wo/computer/proxy.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/proxy.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>给我在zshrc配置一个可以任意切换代理的函数，默认使用代理 zsh ===================== 代理管理 ===================== 默认代理地址（改成你自己的） PROXY DEFAULT="http://127.0.0.1:10808" 预设代理，键名可任意，用法：proxy clash typeset gA PROXY PRESETS= clash "htt</description>
+    </item>
+    <item>
+      <title>tmux（Oh my tmux!）配置笔记</title>
+      <link>https://hanyudeye.github.io/wo/computer/tmux.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/tmux.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>tmux（Oh my tmux ）配置笔记 基于 gpakosz/Oh my tmux （ ~/.tmux ），自定义一律改 .tmux.conf.local ，不改主配置文件。 按 &lt;prefix e （ C a e 或 C b e ）打开本地配置文件。 已开启的实用配置 tmux clipboard 复制模式下选中内容同时复制到系统剪贴板（Linux 需 xsel/xclip/wl copy）</description>
+    </item>
+    <item>
+      <title>Vim 复制到系统剪贴板</title>
+      <link>https://hanyudeye.github.io/wo/computer/vim-clipboard.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/vim-clipboard.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>Vim 复制到系统剪贴板 让 Vim 与系统剪贴板（浏览器、终端、其他编辑器）互通。 前置检查 Vim 必须支持剪贴板（ +clipboard ）： bash vim version grep clipboard +clipboard 表示支持 clipboard 表示不支持（需换带剪贴板的版本或桥接） Ubuntu/Debian 默认的 vim.basic / vim.tiny 通常是 clip</description>
+    </item>
+    <item>
+      <title>QUESTIONS</title>
+      <link>https://hanyudeye.github.io/wo/computer/windows.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/windows.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>QUESTIONS windows 终端如何创建符号链接 在 Windows 终端（cmd）中，使用 mklink 命令创建符号链接： cmd mklink /D /H /J &lt;链接名 &lt;目标路径 不加参数：创建 文件符号链接 。 /D ：创建 目录符号链接 。 /H ：创建硬链接（非符号链接）。 /J ：创建目录联接（junction）。 示例： cmd mklink link.txt C:\p</description>
+    </item>
+    <item>
       <title>Reddit 成长精华 30 篇</title>
       <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/README.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/README.html</guid>
-      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
       <description>Reddit 成长精华 30 篇 从 9 个 Reddit 成长类板块的高赞帖中提炼改编的 30 篇中文长文（每篇 1000 1500 字）。均为原创改写，附原帖链接溯源。 目录 板块 文件 篇数 主题 r/selfimprovement 自我提升 r selfimprovement 自我提升.md 5 戒AI依赖、晨间无手机、允许做得糟、学生活技能、习惯追踪 r/getdisciplined 自</description>
     </item>
     <item>
       <title>r/Mindfulness 精华：正念是能上手的动作，不是玄学</title>
       <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Mindfulness-%E6%AD%A3%E5%BF%B5.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Mindfulness-%E6%AD%A3%E5%BF%B5.html</guid>
-      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
       <description>r/Mindfulness 精华：正念是能上手的动作，不是玄学 从 r/Mindfulness 高赞帖中提炼的3篇成长文章，附原帖链接溯源。 1. 反刍停不下来时，用倒数 5 4 3 2 1 把大脑拽出来 来源： To anyone who successfully overcame rumination, how did you do it? https://www.reddit.com/r/M</description>
     </item>
     <item>
       <title>r/Stoicism 精华：斯多葛不是憋着，是把力气用对地方</title>
       <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Stoicism-%E6%96%AF%E5%A4%9A%E8%91%9B.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-Stoicism-%E6%96%AF%E5%A4%9A%E8%91%9B.html</guid>
-      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
       <description>r/Stoicism 精华：斯多葛不是憋着，是把力气用对地方 从 r/Stoicism 高赞帖中提炼的3篇成长文章，附原帖链接溯源。 1. 控制二分法：最难的不是"知道"，是每天真的把事情分清楚 来源： Grappling with the Dichotomy of Control: My greatest challenge in Stoicism https://www.reddit.com/</description>
     </item>
     <item>
       <title>r/getdisciplined 精华：不靠状态靠系统的4堂纪律课</title>
       <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-getdisciplined-%E8%87%AA%E5%BE%8B.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-getdisciplined-%E8%87%AA%E5%BE%8B.html</guid>
-      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
       <description>r/getdisciplined 精华：不靠状态靠系统的4堂纪律课 从 r/getdisciplined 高赞帖中提炼的4篇成长文章，附原帖链接溯源。 1. 非零日法则：一天可以过得很烂，但不能是零 来源： I just don't care about myself Advice （u/ryans01 的经典回复） https://www.reddit.com/r/getdisciplined/</description>
     </item>
     <item>
       <title>r/selfimprovement 精华：把生活一点点撬起来的5个抓手</title>
       <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-selfimprovement-%E8%87%AA%E6%88%91%E6%8F%90%E5%8D%87.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-selfimprovement-%E8%87%AA%E6%88%91%E6%8F%90%E5%8D%87.html</guid>
-      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
       <description>r/selfimprovement 精华：把生活一点点撬起来的5个抓手 从 r/selfimprovement 高赞帖中提炼的5篇成长文章，附原帖链接溯源。 1. 把思考权拿回来：删掉AI之后我才发现自己有多依赖它 来源： Just deleted chatgpt. Goodbye to false sense of security and achievement https://www.red</description>
     </item>
     <item>
       <title>r/socialskills 精华：社交里最有用的那几条真话</title>
       <link>https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-socialskills-%E7%A4%BE%E4%BA%A4%E6%8A%80%E5%B7%A7.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/Reddit%E6%88%90%E9%95%BF/r-socialskills-%E7%A4%BE%E4%BA%A4%E6%8A%80%E5%B7%A7.html</guid>
-      <pubDate>Mon, 19 Oct 2026 05:35:30 GMT</pubDate>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
       <description>r/socialskills 精华：社交里最有用的那几条真话 从 r/socialskills 高赞帖中提炼的4篇成长文章，附原帖链接溯源。 1. 想见你的人总会腾出时间：关系的成败，在第一次见面就定了 来源： If a person really wants to see you, they will make the time. https://www.reddit.com/r/socials</description>
     </item>
     <item>
-      <title>QUESTIONS</title>
-      <link>https://hanyudeye.github.io/wo/computer/windows.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/windows.html</guid>
-      <pubDate>Sun, 18 Oct 2026 23:28:33 GMT</pubDate>
-      <description>QUESTIONS windows 终端如何创建符号链接 在 Windows 终端（cmd）中，使用 mklink 命令创建符号链接： cmd mklink /D /H /J &lt;链接名 &lt;目标路径 不加参数：创建 文件符号链接 。 /D ：创建 目录符号链接 。 /H ：创建硬链接（非符号链接）。 /J ：创建目录联接（junction）。 示例： cmd mklink link.txt C:\p</description>
+      <title>东南亚</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%9C%E5%8D%97%E4%BA%9A.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%9C%E5%8D%97%E4%BA%9A.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>新加坡 马六甲 红屋广场 官邸 钟楼</description>
     </item>
     <item>
-      <title>MindPaw 机器狗·通俗读本</title>
-      <link>https://hanyudeye.github.io/wo/books/MindPaw%E6%9C%BA%E5%99%A8%E7%8B%97%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/MindPaw%E6%9C%BA%E5%99%A8%E7%8B%97%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
-      <pubDate>Sat, 10 Oct 2026 07:28:03 GMT</pubDate>
-      <description>MindPaw 机器狗·通俗读本 一台约 50 元、能听会走有情绪、还能聊 AI 的桌面四足机器狗 改编自开源仓库 ace trump tech/MindPaw （v2.0），给零基础初学者看 来源仓库：https://github.com/ace trump tech/MindPaw 许可证：代码 MIT，硬件/3D 模型 CC BY NC 4.0，文档 CC BY 4.0 一句话认识它 Min</description>
+      <title>一、如果我是你，我不会先去澳洲读书</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E7%90%86%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AD%A6%E4%B9%A0.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E7%90%86%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AD%A6%E4%B9%A0.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>办理澳大利亚学校学习 我40岁可以半个澳大利亚学校学习吗，学习了在那边工作，给我最优指导和行动路线 可以。你说的应该是 “半工半读”：去澳大利亚读书，同时合法兼职，毕业后找工作并争取长期留下 。 但如果你的目标是 “以后在澳大利亚工作、长期定居” ，我先给你一个很重要的结论： 40岁再走“留学 → 485毕业工签 → 工作 → PR”这条传统路线，已经不是优选。 不是因为40岁不能留学，而是因为你</description>
     </item>
     <item>
-      <title>github</title>
-      <link>https://hanyudeye.github.io/wo/computer/github.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/github.html</guid>
-      <pubDate>Fri, 09 Oct 2026 03:03:53 GMT</pubDate>
-      <description>github 下载资源快速镜像 https://ghproxy.com/https://github.com/user/repo/archive/refs/heads/main.zip https://ghfast.top/https://github.com/... https://gh proxy.com/https://github.com/... https://ghproxy.net/h</description>
+      <title>工作问题</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>这是一个很好的问题。一个地方“好不好找工作”，表面看是岗位数量问题，但背后实际上是 劳动力市场结构 的问题。 简单说： 工作机会 = 企业创造岗位的速度 × 对人才的需求强度 ÷ 可竞争的人才数量 但实际还有很多因素。 1. 最大因素：产业结构（有没有赚钱的企业） 一个地方如果有大量高价值产业，就会产生更多工作。 例如： 美国硅谷 为什么程序员好找工作？ 因为那里集中： AI 公司 软件公司 半导</description>
     </item>
     <item>
-      <title>学习与思维科学 · 通俗读本</title>
-      <link>https://hanyudeye.github.io/wo/books/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%80%9D%E7%BB%B4%E7%A7%91%E5%AD%A6%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%80%9D%E7%BB%B4%E7%A7%91%E5%AD%A6%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
-      <pubDate>Mon, 05 Oct 2026 11:36:48 GMT</pubDate>
-      <description>学习与思维科学 · 通俗读本 依据认知神经科学、学习科学的最新研究，以及 2025–2026 年脑科学与 AI 的前沿进展写成。 回答三件事： 人类的大脑是怎么学习的？记忆是怎么存取和遗忘的？“思考”到底是什么？ 然后追问： AI 是怎么学会这么多东西的？它和大脑到底像不像？ 最后落地成你能直接照做的「学习与思维实施方案」。 宗旨： 学习不是天赋，是懂点底层科学之后的技术活。 序：一本关于「学会学</description>
+      <title>日本旅游</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%A5%E6%9C%AC.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%A5%E6%9C%AC.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>请6天假期，玩6天，2天在路上 签证 不能个人送签，需通过指定旅行社代办 单次旅游签证： 签证费约 200 + 代办费 100~400 = 总计 300~600 元 三年/五年多次签：费用更高，需在职/资产证明 存款证明建议：单次 5~10 万，多次 20 万+ 出签时间：约 5~10 个工作日 预算（单人） 项目 经济 中等 签证 300~600 300~600 机票（淡季） 1500~2500</description>
     </item>
     <item>
-      <title>amix/vimrc 使用手册</title>
-      <link>https://hanyudeye.github.io/wo/computer/amix-vimrc%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/amix-vimrc%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.html</guid>
-      <pubDate>Mon, 05 Oct 2026 11:29:27 GMT</pubDate>
-      <description>amix/vimrc 使用手册 仓库 ~/.vim runtime amix/vimrc fork ,vim 入口 ~/.vimrc 。 你的个人配置 只写在 ~/.vim runtime/my configs.vim 70 行,目前只设了剪贴板和 kj 退插入 。 改主配置会被 git pull 覆盖。 leader 键 = , basic.vim:46 ,下面所有 ,xx 都先按 , 。 零、</description>
-    </item>
-    <item>
-      <title>影响力 · 通俗读本</title>
-      <link>https://hanyudeye.github.io/wo/books/%E5%BD%B1%E5%93%8D%E5%8A%9B.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E5%BD%B1%E5%93%8D%E5%8A%9B.html</guid>
-      <pubDate>Fri, 02 Oct 2026 00:18:30 GMT</pubDate>
-      <description>影响力 · 通俗读本 《影响力》（Influence），罗伯特·B·西奥迪尼（Robert B. Cialdini）著。 一句话： 说服不是修辞技巧问题，是"人怎么省脑子"的问题。 适读人群：做销售、谈判、运营、增长的人；以及觉得自己"不容易被忽悠"的人。 序：这本书到底在讲什么 西奥迪尼的出身很有意思：先是二手车 salesman（培训别人卖车），后来给 FBI 训练人质谈判人员 ，最后转去研究</description>
-    </item>
-    <item>
-      <title>空气炸锅圣经 · 通俗读本</title>
-      <link>https://hanyudeye.github.io/wo/books/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E5%9C%A3%E7%BB%8F%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E5%9C%A3%E7%BB%8F%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
-      <pubDate>Fri, 02 Oct 2026 00:18:30 GMT</pubDate>
-      <description>空气炸锅圣经 · 通俗读本 《Air Fryer Cookbook — The All IN ONE 2022 Air Fryer Bible: 1000 Recipes For Fast And Easy Air Fried Healthy Meals》，Sage Cooke 著，2022 年自出版，1125 页。 一句话： 空气炸锅的价值不在"少放油"，而在"让一个人愿意天天做饭"。降低门槛比</description>
+      <title>独自旅行</title>
+      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%8B%AC%E8%87%AA%E6%97%85%E8%A1%8C.html</link>
+      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%8B%AC%E8%87%AA%E6%97%85%E8%A1%8C.html</guid>
+      <pubDate>Tue, 20 Oct 2026 09:28:05 GMT</pubDate>
+      <description>有些事情不要等，想去就去，尽快考察。 韩国，门槛最低 欧洲，西班牙 3年大赦，苦3年，或旅游签，facebook 找雇主 澳大利亚 要语言+技能 苦学习，雅思学 Academic 面签国： 波黑，塞尔维亚，泰国</description>
     </item>
     <item>
       <title>2026-9-28-defrose-the-bridge</title>
@@ -911,95 +995,11 @@
       <description>我是断电后用热水慢慢化冰，弄了3个小时。 下面是 AI文章 老冰箱冷冻室抽屉厚冰 断电快速除霜 适用于直冷冰箱、抽屉式冷冻室，冰层 1cm，抽屉拉不动的情况。 准备（2分钟） 断电 ：直接拔插头，比拧旋钮快 转移食物 ：用大塑料袋+毛巾/被子包好，包好放阴凉处1小时不会坏，夏天塞几个冻矿泉水瓶一起包 拆抽屉+接水 ：能抽出的抽屉全抽出，底下铺大毛巾+盆/烤盘接水，地上再铺一块 快速除霜（15 20</description>
     </item>
     <item>
-      <title>fzf 教程</title>
-      <link>https://hanyudeye.github.io/wo/computer/fzf.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/fzf.html</guid>
-      <pubDate>Mon, 21 Sep 2026 21:23:26 GMT</pubDate>
-      <description>fzf 教程 fzf（fuzzy finder，模糊查找器）是一个交互式命令行工具：读取输入流，让你用键盘模糊过滤、选中一行，选中的内容输出到 stdout，供其他命令继续使用。 检查是否安装： bash fzf version 0.67.0 debian 本文基于本机 Debian 包 0.67.0。 基本用法 bash fzf 浏览当前目录及子目录的所有文件（交互式选择） echo aaa b</description>
-    </item>
-    <item>
-      <title>===================== 代理管理 =====================</title>
-      <link>https://hanyudeye.github.io/wo/computer/proxy.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/proxy.html</guid>
-      <pubDate>Mon, 21 Sep 2026 21:23:26 GMT</pubDate>
-      <description>给我在zshrc配置一个可以任意切换代理的函数，默认使用代理 zsh ===================== 代理管理 ===================== 默认代理地址（改成你自己的） PROXY DEFAULT="http://127.0.0.1:10808" 预设代理，键名可任意，用法：proxy clash typeset gA PROXY PRESETS= clash "htt</description>
-    </item>
-    <item>
-      <title>Vim 复制到系统剪贴板</title>
-      <link>https://hanyudeye.github.io/wo/computer/vim-clipboard.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/vim-clipboard.html</guid>
-      <pubDate>Mon, 21 Sep 2026 21:23:26 GMT</pubDate>
-      <description>Vim 复制到系统剪贴板 让 Vim 与系统剪贴板（浏览器、终端、其他编辑器）互通。 前置检查 Vim 必须支持剪贴板（ +clipboard ）： bash vim version grep clipboard +clipboard 表示支持 clipboard 表示不支持（需换带剪贴板的版本或桥接） Ubuntu/Debian 默认的 vim.basic / vim.tiny 通常是 clip</description>
-    </item>
-    <item>
-      <title>情商精要 · 通俗读本</title>
-      <link>https://hanyudeye.github.io/wo/books/%E6%83%85%E5%95%86%E7%B2%BE%E8%A6%81%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E6%83%85%E5%95%86%E7%B2%BE%E8%A6%81%C2%B7%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
-      <pubDate>Sat, 19 Sep 2026 09:25:54 GMT</pubDate>
-      <description>情商精要 · 通俗读本 把"高情商"从人情世故里捞出来，讲成可以练习的大白话。 这本书不教你怎么"会来事"，只回答一个问题： 怎么让关系里的每个人——包括你自己——都舒服，而且持续舒服 。 适读人群：任何一个觉得"一句话没说对就搞砸一件事"的人。包括我自己。 序：高情商不是"会说话" 很多人一提情商，想到的是场面话、圆滑、八面玲珑。不是的。 高情商的高手，经常一句话也不说。 他只是让对面那个人觉得</description>
-    </item>
-    <item>
-      <title>计算机必看书单</title>
-      <link>https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%BF%85%E7%9C%8B%E4%B9%A6%E5%8D%95.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%BF%85%E7%9C%8B%E4%B9%A6%E5%8D%95.html</guid>
-      <pubDate>Fri, 18 Sep 2026 22:05:33 GMT</pubDate>
-      <description>计算机必看书单 按「打基础 → 深入 → 进阶」的顺序阅读，先精读打基础部分即可受益终身。 打基础（结构地基） 《计算机科学概论》 （Brookshear）— 零基础入门，建立全局图景，读后再去学语言/框架事半功倍 《编码：隐匿在计算机软硬件背后的语言》 （Petzold）— 从灯泡到 CPU，讲清计算机到底怎么工作，轻松又有深度 《计算机组成与设计：硬件/软件接口》 （Patterson &amp; H</description>
-    </item>
-    <item>
-      <title>计算机科学精要 · 通俗读本</title>
-      <link>https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/books/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E7%B2%BE%E8%A6%81%E9%80%9A%E4%BF%97%E8%AF%BB%E6%9C%AC.html</guid>
-      <pubDate>Fri, 18 Sep 2026 22:05:33 GMT</pubDate>
-      <description>计算机科学精要 · 通俗读本 依据 Brookshear《计算机科学概论》核心知识重写：把教材压缩成大白话，把抽象概念讲成故事。 每个知识点只讲「是什么、为什么、怎么用」，删掉公式堆砌与重复论证，保留最重要的东西。 序：计算机科学到底研究什么？ 很多人以为计算机科学就是「学编程」。其实编程只是「使用语言」——计算机科学真正研究的是两个更基本的问题： 1. 如何表示信息？ （数据存储） 2. 如何加</description>
-    </item>
-    <item>
-      <title>tmux（Oh my tmux!）配置笔记</title>
-      <link>https://hanyudeye.github.io/wo/computer/tmux.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/computer/tmux.html</guid>
-      <pubDate>Wed, 16 Sep 2026 02:45:04 GMT</pubDate>
-      <description>tmux（Oh my tmux ）配置笔记 基于 gpakosz/Oh my tmux （ ~/.tmux ），自定义一律改 .tmux.conf.local ，不改主配置文件。 按 &lt;prefix e （ C a e 或 C b e ）打开本地配置文件。 已开启的实用配置 tmux clipboard 复制模式下选中内容同时复制到系统剪贴板（Linux 需 xsel/xclip/wl copy）</description>
-    </item>
-    <item>
       <title>2026-9-10-do-housework</title>
       <link>https://hanyudeye.github.io/wo/do/2026-9-10-do-housework.html</link>
       <guid isPermaLink="true">https://hanyudeye.github.io/wo/do/2026-9-10-do-housework.html</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
       <description>用纸擦玻璃能擦干净但费劲，有没有更好的办法 有，别再用纸硬擦。最省力的是： 湿擦溶解污渍 + 玻璃刮一次刮净 + 干布收边 。 工具： 喷壶、超细纤维布/海绵、玻璃刮水器（橡胶刮）、一块鱼鳞布或干超细纤维布。 清洁液： 温水 500ml + 洗洁精 2~3 滴，可再加白醋 50ml；油污重就加一点酒精，干得快。 步骤： 1. 先掸掉浮灰。 2. 喷清洁液，用湿布或海绵打圈擦一遍，让污渍溶解。 3.</description>
-    </item>
-    <item>
-      <title>独自旅行</title>
-      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%8B%AC%E8%87%AA%E6%97%85%E8%A1%8C.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E7%8B%AC%E8%87%AA%E6%97%85%E8%A1%8C.html</guid>
-      <pubDate>Mon, 07 Sep 2026 09:30:05 GMT</pubDate>
-      <description>有些事情不要等，想去就去，尽快考察。 韩国，门槛最低 欧洲，西班牙 3年大赦，苦3年，或旅游签，facebook 找雇主 澳大利亚 要语言+技能 苦学习，雅思学 Academic 面签国： 波黑，塞尔维亚，泰国</description>
-    </item>
-    <item>
-      <title>一、如果我是你，我不会先去澳洲读书</title>
-      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E7%90%86%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AD%A6%E4%B9%A0.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%8A%9E%E7%90%86%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%AD%A6%E4%B9%A0.html</guid>
-      <pubDate>Sat, 22 Aug 2026 09:31:15 GMT</pubDate>
-      <description>办理澳大利亚学校学习 我40岁可以半个澳大利亚学校学习吗，学习了在那边工作，给我最优指导和行动路线 可以。你说的应该是 “半工半读”：去澳大利亚读书，同时合法兼职，毕业后找工作并争取长期留下 。 但如果你的目标是 “以后在澳大利亚工作、长期定居” ，我先给你一个很重要的结论： 40岁再走“留学 → 485毕业工签 → 工作 → PR”这条传统路线，已经不是优选。 不是因为40岁不能留学，而是因为你</description>
-    </item>
-    <item>
-      <title>工作问题</title>
-      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98.html</guid>
-      <pubDate>Fri, 21 Aug 2026 08:32:17 GMT</pubDate>
-      <description>这是一个很好的问题。一个地方“好不好找工作”，表面看是岗位数量问题，但背后实际上是 劳动力市场结构 的问题。 简单说： 工作机会 = 企业创造岗位的速度 × 对人才的需求强度 ÷ 可竞争的人才数量 但实际还有很多因素。 1. 最大因素：产业结构（有没有赚钱的企业） 一个地方如果有大量高价值产业，就会产生更多工作。 例如： 美国硅谷 为什么程序员好找工作？ 因为那里集中： AI 公司 软件公司 半导</description>
-    </item>
-    <item>
-      <title>东南亚</title>
-      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%9C%E5%8D%97%E4%BA%9A.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E4%B8%9C%E5%8D%97%E4%BA%9A.html</guid>
-      <pubDate>Fri, 07 Aug 2026 03:18:52 GMT</pubDate>
-      <description>新加坡 马六甲 红屋广场 官邸 钟楼</description>
-    </item>
-    <item>
-      <title>日本旅游</title>
-      <link>https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%A5%E6%9C%AC.html</link>
-      <guid isPermaLink="true">https://hanyudeye.github.io/wo/living/%E7%8E%AF%E7%90%83%E6%97%85%E8%A1%8C/%E6%97%A5%E6%9C%AC.html</guid>
-      <pubDate>Fri, 07 Aug 2026 03:18:52 GMT</pubDate>
-      <description>请6天假期，玩6天，2天在路上 签证 不能个人送签，需通过指定旅行社代办 单次旅游签证： 签证费约 200 + 代办费 100~400 = 总计 300~600 元 三年/五年多次签：费用更高，需在职/资产证明 存款证明建议：单次 5~10 万，多次 20 万+ 出签时间：约 5~10 个工作日 预算（单人） 项目 经济 中等 签证 300~600 300~600 机票（淡季） 1500~2500</description>
     </item>
     <item>
       <title>美加澳新签证</title>

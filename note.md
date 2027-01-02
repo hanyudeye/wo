@@ -13,8 +13,8 @@ https://www.ezindie.com/weekly/issue-170
 
 https://www.mereith.com/post/203 如何做自己的开发 agent ，弄自己的agent 分身
 
-## 订阅
 
-https://www.ermao.net/sub/v2ray/ermao.net
+## 躺床上玩手机让我很堕落，要改变习惯
 
+## 别想着修改笔记啊什么的，想想把事业这一件事做好
 

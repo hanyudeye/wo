@@ -70,7 +70,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
         "  <channel>",
-        f"    <title>{sax.escape('蠢货手记')}</title>",
+        f"    <title>{sax.escape('岁月往事')}</title>",
         f"    <link>{SITE}/</link>",
         f"    <description>{sax.escape('写给自己的笔记：怎么活、怎么学、怎么做事。')}</description>",
         "    <language>zh-CN</language>",
